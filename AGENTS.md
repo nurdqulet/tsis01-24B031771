@@ -18,7 +18,7 @@ Do not add: phone number, address, email, grades, documents, photos, names of ot
 - In HTML, text elements get `data-i18n="block.item"`; attributes get `data-i18n-attr="attr:key"`.
 - Every content block is `<section data-section="NAME">` with NAME from: intro, education, subjects, activities, projects, plans, contact, privacy.
 - Language buttons keep `data-testid="lang-kk|lang-ru|lang-en"`; the mobile menu button keeps `data-testid="menu"`.
-- Plain CSS in `src/css/style.css`, variables in `:root`, mobile rules in one `@media (max-width: 720px)` block.
+- Plain CSS in `src/css/style.css`, variables in `:root`, mobile rules in one `@media (max-width: 960px)` block.
 - All links and assets use HTTPS or relative paths. No `http://`.
 - Every `<img>` has a meaningful `alt`.
 - Commit messages: short imperative sentence ("Add ...", "Fix ...").

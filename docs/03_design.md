@@ -23,7 +23,7 @@ Static website, no backend and no database. Files in `src/`:
 | File | Role |
 | --- | --- |
 | `index.html` | Structure. Every content block is a `<section data-section="...">`. Every text element has `data-i18n="key"`. |
-| `css/style.css` | All styles. Desktop first, mobile rules in `@media (max-width: 720px)`. |
+| `css/style.css` | All styles. Desktop first, mobile rules in `@media (max-width: 960px)`. |
 | `js/translations.js` | All texts: object `TRANSLATIONS` with keys `kk`, `ru`, `en`. Same keys in each language. |
 | `js/main.js` | `setLanguage(lang)`, mobile menu, scroll animation. |
 | `img/logo.svg` | Simple "N" logo, my own SVG. |
@@ -33,7 +33,7 @@ The hosting (InfinityFree) only serves these files over HTTPS. The content of `s
 ## Navigation
 
 - Header is sticky. It has the logo (link to the top), links to 6 blocks and 3 language buttons.
-- On screens up to 720 px the links are hidden behind the "Menu" button (`data-testid="menu"`). The language buttons stay visible outside the menu, so the visitor can always change the language.
+- On screens up to 960 px the links are hidden behind the "Menu" button (`data-testid="menu"`). The language buttons stay visible outside the menu, so the visitor can always change the language.
 - After a link in the mobile menu is clicked, the menu closes.
 
 ## Language switching

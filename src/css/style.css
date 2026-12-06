@@ -156,7 +156,7 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
 }
 
 /* Mobile */
-@media (max-width: 720px) {
+@media (max-width: 960px) {
   /* Without JS: the links stay visible in a second row under the logo */
   .header__row { flex-wrap: wrap; height: auto; padding-top: 12px; padding-bottom: 12px; }
   .nav { order: 1; width: 100%; flex-wrap: wrap; gap: 4px 16px; margin-left: 0; }
@@ -186,4 +186,16 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
   .intro__name { font-size: 2.4rem; }
   .cards--2, .cards--3 { grid-template-columns: 1fr; }
   h2 { font-size: 1.5rem; }
+}
+
+/* Keyboard focus: a clear outline on links and buttons */
+a:focus-visible, button:focus-visible { outline: 3px solid var(--black); outline-offset: 2px; }
+
+/* After a nav jump the section title is not hidden under the sticky header */
+section { scroll-margin-top: var(--header-height); }
+
+/* Visitors who turned off animations in their system settings */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .reveal { transition: none; transform: none; }
 }

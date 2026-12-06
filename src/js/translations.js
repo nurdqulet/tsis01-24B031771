@@ -10,6 +10,7 @@ const TRANSLATIONS = {
     "nav.projects": "Projects",
     "nav.plans": "Plans",
     "nav.contact": "Contact",
+    "nav.privacy": "Privacy",
     "nav.menu": "Menu",
     "nav.langLabel": "Language",
     "nav.label": "Main navigation",
@@ -62,7 +63,7 @@ const TRANSLATIONS = {
     "contact.text": "The best way to reach me is through GitHub.",
     "contact.github": "GitHub",
     "privacy.title": "Privacy",
-    "privacy.text": "This site has no forms, no cookies and no analytics. It only saves your chosen language in your browser. I don't publish my phone number, address, grades or documents here.",
+    "privacy.text": "This site has no forms and no analytics, and it sets no cookies itself. It only saves the language you choose in your browser. The free hosting (InfinityFree) may add a technical cookie to block bots. I don't publish my phone number, address, grades or documents here.",
     "footer.text": "Made for the Software Engineering course at KBTU, 2026."
   },
 
@@ -75,6 +76,7 @@ const TRANSLATIONS = {
     "nav.projects": "Проекты",
     "nav.plans": "Планы",
     "nav.contact": "Контакты",
+    "nav.privacy": "Приватность",
     "nav.menu": "Меню",
     "nav.langLabel": "Язык",
     "nav.label": "Основная навигация",
@@ -127,7 +129,7 @@ const TRANSLATIONS = {
     "contact.text": "Связаться со мной лучше всего через GitHub.",
     "contact.github": "GitHub",
     "privacy.title": "Конфиденциальность",
-    "privacy.text": "На этом сайте нет форм, cookie и аналитики. Он только запоминает выбранный язык в вашем браузере. Я не публикую здесь номер телефона, адрес, оценки и документы.",
+    "privacy.text": "На этом сайте нет форм и аналитики, сам сайт не ставит cookie. Он только запоминает выбранный вами язык в вашем браузере. Бесплатный хостинг (InfinityFree) может добавить технический cookie для защиты от ботов. Я не публикую здесь номер телефона, адрес, оценки и документы.",
     "footer.text": "Сделано для курса Software Engineering в KBTU, 2026."
   },
 
@@ -140,6 +142,7 @@ const TRANSLATIONS = {
     "nav.projects": "Жобалар",
     "nav.plans": "Жоспарлар",
     "nav.contact": "Байланыс",
+    "nav.privacy": "Құпиялылық",
     "nav.menu": "Мәзір",
     "nav.langLabel": "Тіл",
     "nav.label": "Негізгі навигация",
@@ -192,7 +195,7 @@ const TRANSLATIONS = {
     "contact.text": "Менімен GitHub арқылы байланысқан ыңғайлы.",
     "contact.github": "GitHub",
     "privacy.title": "Құпиялылық",
-    "privacy.text": "Бұл сайтта формалар, cookie және аналитика жоқ. Ол тек таңдаған тіліңізді браузерде сақтайды. Мен мұнда телефон нөмірімді, мекенжайымды, бағаларымды және құжаттарымды жарияламаймын.",
+    "privacy.text": "Бұл сайтта формалар мен аналитика жоқ, сайттың өзі cookie қоймайды. Ол тек сіз таңдаған тілді браузерде сақтайды. Тегін хостинг (InfinityFree) боттардан қорғау үшін техникалық cookie қосуы мүмкін. Мен мұнда телефон нөмірімді, мекенжайымды, бағаларымды және құжаттарымды жарияламаймын.",
     "footer.text": "ҚБТУ-дағы Software Engineering курсы үшін жасалды, 2026."
   }
 };

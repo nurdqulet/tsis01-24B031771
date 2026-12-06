@@ -71,6 +71,9 @@ async def main():
         insecure = [l for l in ext_links if l.startswith("http://")]
         check("A-09", "external links use https", not insecure, f"links={ext_links}")
 
+        no_rel = await page.evaluate("[...document.querySelectorAll('a[target=_blank]')].filter(a => !(a.rel || '').includes('noopener')).length")
+        check("A-13", "new-tab links have rel=noopener", no_rel == 0, f"missing={no_rel}")
+
         # ---------- mobile ----------
         mobile = await browser.new_page(viewport={"width": 375, "height": 740})
         await mobile.goto(URL)
@@ -78,6 +81,15 @@ async def main():
             await mobile.click(f'[data-testid="lang-{code}"]')
             width = await mobile.evaluate("document.documentElement.scrollWidth")
             check("A-10" + code, f"no horizontal scroll at 375 px ({code})", width <= 375, f"scrollWidth={width}")
+
+        # tablet width: header must also fit
+        tablet = await browser.new_page(viewport={"width": 768, "height": 1024})
+        await tablet.goto(URL)
+        widths = []
+        for code in ["kk", "ru", "en"]:
+            await tablet.click(f'[data-testid="lang-{code}"]')
+            widths.append(await tablet.evaluate("document.documentElement.scrollWidth"))
+        check("A-14", "no horizontal scroll at 768 px (kk/ru/en)", max(widths) <= 768, f"scrollWidth={widths}")
 
         await mobile.click('[data-testid="menu"]')
         await mobile.click('#nav a[href="#projects"]')

@@ -62,11 +62,16 @@ function setLanguage(lang) {
   translateTexts(dict);
   translateAttributes(dict);
   markActiveButton(lang);
+}
+
+// Visitor clicked a language button: show it and remember it
+function chooseLanguage(lang) {
+  setLanguage(lang);
   saveLang(lang);
 }
 
 langButtons.forEach((btn) => {
-  btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
+  btn.addEventListener("click", () => chooseLanguage(btn.dataset.lang));
 });
 
 // ---------- mobile menu ----------
@@ -84,6 +89,11 @@ menuBtn.addEventListener("click", () => {
 // after a link is clicked, close the menu so the section is visible
 nav.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", closeMenu);
+});
+
+// the Escape key also closes the menu
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") closeMenu();
 });
 
 // ---------- scroll animation ----------
