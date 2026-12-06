@@ -113,9 +113,8 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
 /* Short facts next to the intro text */
 .facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .facts li {
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-left: 4px solid var(--violet);
+  background: #f6f2ff;
+  border: 1px solid #e2d8ff;
   border-radius: var(--radius);
   padding: 14px 16px;
   color: var(--muted);
@@ -213,10 +212,10 @@ section { scroll-margin-top: var(--header-height); }
   .js .reveal { transition: none; transform: none; }
 }
 
-/* Cards: small lift on hover, violet line on top for interests */
+/* Cards: small lift on hover, light violet tint for interests */
 .card { transition: transform 0.2s, box-shadow 0.2s; }
 .card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(17, 17, 17, 0.08); }
-.card--accent { border-top: 4px solid var(--violet); }
+.card--accent { background: #faf8ff; border-color: #e2d8ff; }
 
 /* Tags on project cards */
 .tags { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
