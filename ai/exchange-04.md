@@ -11,7 +11,7 @@ After the testing stage (exchange-03) found 4 defects, Claude Code gave them to 
 
 ## Exact prompt
 
-> You are helping a student (KBTU Software Engineering, TSIS #01) fix bugs in a small static personal website. Repository: C:\Users\Nurdaulet\Documents\TSIS01\tsis01-24B031771 (site in src/: index.html, css/style.css, js/translations.js, js/main.js; checks in tests/check_site.py; rules in AGENTS.md). The student must be able to explain every line, so keep fixes small and simple: plain HTML/CSS/JS, no new libraries, no new features.
+> You are helping a student (KBTU Software Engineering, TSIS #01) fix bugs in a small static personal website. Repository: <repo> (site in src/: index.html, css/style.css, js/translations.js, js/main.js; checks in tests/check_site.py; rules in AGENTS.md). The student must be able to explain every line, so keep fixes small and simple: plain HTML/CSS/JS, no new libraries, no new features.
 >
 > A testing run found these verified defects:
 > 1. The "Skip to content" link (src/index.html line 12) is never translated: no data-i18n and no key in translations.js.
@@ -28,7 +28,7 @@ After the testing stage (exchange-03) found 4 defects, Claude Code gave them to 
 >
 > Final report in plain short English: for each defect, the cause, the exact change (file and what changed), and how you verified it; then the check results table; then anything you were not sure about.
 
-(Full local paths to python.exe and the scratchpad folder were shortened here.)
+(Local paths were shortened here: the repository folder is written as `<repo>`, and the paths to python.exe and the scratchpad folder are removed. The rest of the prompt is exact.)
 
 ## Complete response
 
@@ -122,6 +122,7 @@ After the testing stage (exchange-03) found 4 defects, Claude Code gave them to 
 ## Changes made
 
 - Commit "Fix untranslated accessibility texts and keep content visible without JavaScript".
+- Later I removed the two logo images from the page (commit "Update content after my review ..."), so the keys `logo.alt` and `intro.logoAlt` were deleted too. The N logo came back later as an inline SVG in the header with `aria-hidden="true"`, so it needs no alt. `skip.link`, `logo.label` and `nav.label` are still used. Now every language has 92 keys, not 62.
 
 ## Verification sources
 

@@ -11,7 +11,7 @@ Claude Code gave the refactoring stage to a separate Claude agent. The goal was 
 
 ## Exact prompt
 
-> You are helping a student (KBTU Software Engineering, TSIS #01) refactor a small static personal website so the code is cleaner, WITHOUT changing what the site does or how it looks. Repository: C:\Users\Nurdaulet\Documents\TSIS01\tsis01-24B031771 (site in src/: index.html, css/style.css, js/translations.js, js/main.js; checks in tests/check_site.py; rules in AGENTS.md; design notes in docs/03_design.md). The student is a 2nd-year student who must explain every line at a defence, so the result must be simpler or equally simple, never cleverer. No frameworks, no build tools, no new files unless really needed.
+> You are helping a student (KBTU Software Engineering, TSIS #01) refactor a small static personal website so the code is cleaner, WITHOUT changing what the site does or how it looks. Repository: <repo> (site in src/: index.html, css/style.css, js/translations.js, js/main.js; checks in tests/check_site.py; rules in AGENTS.md; design notes in docs/03_design.md). The student is a 2nd-year student who must explain every line at a defence, so the result must be simpler or equally simple, never cleverer. No frameworks, no build tools, no new files unless really needed.
 >
 > Task:
 > 1. Read AGENTS.md and all four src files.
@@ -22,7 +22,7 @@ Claude Code gave the refactoring stage to a separate Claude agent. The goal was 
 >
 > Final report in plain short English: a numbered list of each refactoring (what, where, why), a list of refactorings you considered but rejected and why, the check results, and whether the before/after screenshots look the same.
 
-(Full local paths to python.exe and the scratchpad folder were shortened here.)
+(Local paths were shortened here: the repository folder is written as `<repo>`, and the paths to python.exe and the scratchpad folder are removed. The rest of the prompt is exact.)
 
 ## Complete response
 
@@ -76,12 +76,14 @@ Claude Code gave the refactoring stage to a separate Claude agent. The goal was 
 
 ## Problems found
 
+- The prompt calls me a "2nd-year student". That is wrong: I started in 2024, so in Fall 2026 I am in my 3rd year. It did not change the result.
 - None in behaviour. I read the new `main.js` myself; it is longer by a few lines but each function now does one thing, which is easier to explain.
 - Removing `document.title = ...` was a real duplicate (the `<title>` already has `data-i18n`), the title tests A-01..A-03 still pass.
 
 ## Changes made
 
 - Commit "Refactor CSS and main.js for readability (no behaviour change)".
+- Points 2 and 5 were about the old light theme. When I changed the site to a dark theme (commit "Restyle to a dark theme ..."), the colour variables changed, and `--violet-light` came back as a lighter violet for small text on the dark background. `--header-height`, `--violet-dark`, the shared button rule and the split `setLanguage()` are still there.
 
 ## Verification sources
 

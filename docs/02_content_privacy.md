@@ -14,7 +14,7 @@ All texts are in `src/js/translations.js`. Each item exists in all three languag
 | plans | Finish KBTU, front-end, product team, own product | yes | yes | yes | Me |
 | contact | GitHub link | yes | yes | yes | Me |
 | privacy | What the site stores and what is not published | yes | yes | yes | Me |
-| logo | `img/logo.svg` (tab icon) and the same N mark inline in the header, from my design portfolio | — | — | — | Me |
+| logo | `img/logo.svg` (tab icon) and the same N mark inline in the header, my own logo | — | — | — | Me |
 | screenshots | `img/tulpar-dashboard.jpg`, `img/smart-campus.jpg`, `img/lost-and-found.jpg`, `img/photomeet.jpg`, `img/mockup-fit.jpg`, alt text in 3 languages | yes | yes | yes | From my course reports |
 | page metadata | title, meta description | yes | yes | yes | Me |
 

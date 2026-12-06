@@ -7,11 +7,11 @@ stage: testing
 ---
 ## Prompt summary
 
-I asked Claude Code to do the remaining AI stages for me ("диалоги можешь сам создать я незнаю как"). Claude Code gave the testing stage to a separate Claude agent with the prompt below. The agent ran my Playwright check script, made mobile screenshots and looked for real defects. It was told not to change code.
+After the first version, I asked Claude Code to run the next stages: testing, debugging, refactoring and review. For each stage Claude Code wrote an English prompt and gave it to a separate Claude agent (a subagent). The prompt below is that text for the testing stage. The agent ran my Playwright check script, made mobile screenshots and looked for real defects. It was told not to change code.
 
 ## Exact prompt
 
-> You are helping a student (KBTU Software Engineering, TSIS #01) test a small static personal website. Repository: C:\Users\Nurdaulet\Documents\TSIS01\tsis01-24B031771 (site in src/, automated check script in tests/check_site.py, requirements and acceptance criteria AC-01..AC-10 in docs/01_requirements.md and docs/requirements.csv, project rules in AGENTS.md).
+> You are helping a student (KBTU Software Engineering, TSIS #01) test a small static personal website. Repository: <repo> (site in src/, automated check script in tests/check_site.py, requirements and acceptance criteria AC-01..AC-10 in docs/01_requirements.md and docs/requirements.csv, project rules in AGENTS.md).
 >
 > Task (testing stage, do NOT edit any file in src/ or tests/):
 > 1. Start a local server: from the src folder run `python -m http.server 8000` in the background.
@@ -22,7 +22,7 @@ I asked Claude Code to do the remaining AI stages for me ("диалоги мож
 >
 > Final report (in English, plain and short): a table of every automated check with PASS/FAIL, what you saw in the mobile screenshots, and a numbered list of verified defects with file and line and how you confirmed each. Do not fix anything.
 
-(Full local paths to python.exe and the scratchpad folder were shortened here.)
+(Local paths were shortened here: the repository folder is written as `<repo>`, and the paths to python.exe and the scratchpad folder are removed. The rest of the prompt is exact.)
 
 ## Complete response
 
@@ -87,6 +87,7 @@ I asked Claude Code to do the remaining AI stages for me ("диалоги мож
 ## Changes made
 
 - No code changes in this stage (testing only).
+- Note: these screenshots show the site as it was at that time (light theme, big N logo in the intro, 4 projects). The look and content changed later; screenshots of the final site are in `docs/evidence/final/`.
 
 ## Verification sources
 

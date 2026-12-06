@@ -49,13 +49,17 @@ Generated code (first usable output): `src/index.html`, `src/css/style.css`, `sr
 
 - Claude was not sure whether 2028 was my school or KBTU year; it is my KBTU graduation year.
 - The first suggestions included personal items I do not want on the site.
+- I asked Claude to suggest hobbies and achievements. Some of its ideas were general and could fit any student, so I did not take them as they were; I kept only things that are true about me.
 - School name and GitHub link were left as placeholders `{{SCHOOL_..}}` / `{{GITHUB}}`.
+- I did not see it at first, but two projects in this output (DocsLens and Deal Finder) were only my ideas. I found it later when I read the whole site.
 
 ## Changes made
 
 - Removed some personal content (commit "Change content scope ...").
 - Added SITE (School of Information Technology and Engineering) to the KBTU card.
 - Kept the subject list to courses I am sure about.
+- Put in the real school name and my GitHub link (commit "Add school name and GitHub link to the site and README").
+- Later, after reading the site myself, I replaced DocsLens and Deal Finder with my real projects (commits "Update content after my review ..." and "Add Lost & Found, PhotoMeet and Mockup Fit projects ...").
 
 ## Verification sources
 

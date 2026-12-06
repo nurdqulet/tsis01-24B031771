@@ -25,3 +25,14 @@ I asked Claude to remove some personal content it had suggested and to keep the 
 - Code: `docs/evidence/first-output/` (copy of `src/` at that moment)
 - Screenshots: `first-output-desktop.png` (EN) and `first-output-mobile-kk.png` (KK, 375 px)
 - Known problems in the first output: school name was a placeholder (`{{SCHOOL_..}}`), GitHub link was a placeholder (`{{GITHUB}}`).
+- Two projects in the first output (DocsLens, Deal Finder) were only my ideas, not things I really built. I noticed it later, when I read the whole site myself.
+
+## How the final site differs from the first output
+
+The first output is kept as it was. The final site (`src/`, screenshots in `docs/evidence/final/`) is different:
+
+- real school name and GitHub link instead of placeholders;
+- five real projects with screenshots and a "My part" line (TulparCredit, Smart Campus, Lost & Found, PhotoMeet, Mockup Fit) instead of the idea projects;
+- an achievements card, a tools / "Learning now" block under the subjects;
+- dark theme, my N logo in the header, Medeo Sans font;
+- a Privacy link in the menu and the fixes from testing and review (exchanges 03-06).

@@ -18,6 +18,7 @@
     "InfinityFree may add its own anti-bot cookie on the first visit; the site itself sets no cookies (stated in the Privacy block).",
     "Without JavaScript the page is shown only in English (language buttons need JavaScript).",
     "If JavaScript stops in the middle of main.js, some sections can stay hidden; only JavaScript fully off is covered.",
-    "Automated checks compare texts with the dictionary; translation quality was checked only by me."
+    "Automated checks compare texts with the dictionary; translation quality was checked only by me.",
+    "Manual testing with another person was not done before the deadline."
   ]
 }

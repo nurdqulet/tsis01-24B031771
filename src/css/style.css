@@ -95,7 +95,7 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
   text-decoration: none;
 }
 
-/* N mark from my design portfolio: light legs, violet diagonal */
+/* My N mark: light legs, violet diagonal */
 .logo__mark { width: 33px; height: 18px; }
 .logo__leg { fill: var(--black); }
 .logo__diag { fill: var(--violet); }

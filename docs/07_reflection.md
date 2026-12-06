@@ -6,7 +6,7 @@ My first prompt to Claude was a short list: my group, my subjects, my projects a
 
 The biggest change from the first prompt to launch was in the content, not in the code. I removed things that were not true or that I did not want to show. I added my real school, the School-Lyceum of Information Technology No. 3 in Kyzylorda. I replaced the two idea projects with my real work: TulparCredit (our team project, where I did the repayment rules, the rules block and the ER diagram), Smart Campus, Lost & Found from Web Development, my Flutter app PhotoMeet and my Figma plugin Mockup Fit. Every project card now has a screenshot and a short "My part" line, so I can explain what exactly I did. I also added an achievements card with facts I can prove. I wrote the Kazakh text myself, because the generated Kazakh was understandable but sounded unnatural in some places.
 
-I also made the site look like my design portfolio: a dark theme, my N logo and the Medeo Sans font. The code changed less. The structure stayed the same: `index.html`, `style.css`, `translations.js` and `main.js` with `setLanguage()`. The changes came from testing and review: translated accessibility labels, content visible without JavaScript, a Privacy link and reduced motion.
+I also changed the look: a dark theme, my N logo and the Medeo Sans font. The code changed less. The structure stayed the same: `index.html`, `style.css`, `translations.js` and `main.js` with `setLanguage()`. The changes came from testing and review: translated accessibility labels, content visible without JavaScript, a Privacy link and reduced motion.
 
 ## What I verified
 

@@ -11,7 +11,7 @@ Claude Code gave the review stage to a separate Claude agent ("agentic code revi
 
 ## Exact prompt
 
-> You are an agentic code reviewer for a student's TSIS #01 project (KBTU Software Engineering): a static one-page personal website in kk/ru/en. Repository: C:\Users\Nurdaulet\Documents\TSIS01\tsis01-24B031771. Read AGENTS.md (project rules and acceptance criteria), docs/01_requirements.md and docs/requirements.csv (FR, NFR, AC-01..AC-10), docs/02_content_privacy.md, then review src/index.html, src/css/style.css, src/js/main.js, src/js/translations.js and tests/check_site.py.
+> You are an agentic code reviewer for a student's TSIS #01 project (KBTU Software Engineering): a static one-page personal website in kk/ru/en. Repository: <repo>. Read AGENTS.md (project rules and acceptance criteria), docs/01_requirements.md and docs/requirements.csv (FR, NFR, AC-01..AC-10), docs/02_content_privacy.md, then review src/index.html, src/css/style.css, src/js/main.js, src/js/translations.js and tests/check_site.py.
 >
 > This is a REVIEW ONLY. Do not edit, create or delete any file and do not commit.
 >
@@ -23,6 +23,8 @@ Claude Code gave the review stage to a separate Claude agent ("agentic code revi
 > Rules: only report what you verified by reading the code (give file:line). Keep each suggestion small; the student must explain every line at a defence. You may also include suggestions you think are optional or even not worth doing, but mark them as such.
 >
 > Final report in plain short English: a numbered list of suggestions R-01, R-02, ... each with: area, file:line, problem, suggested change (concrete), and your priority (must / should / optional). End with a short list of things that are already fine.
+
+(Local paths were shortened here: the repository folder is written as `<repo>`, and the paths to python.exe and the scratchpad folder are removed. The rest of the prompt is exact.)
 
 ## Complete response
 
@@ -123,7 +125,9 @@ Claude Code gave the review stage to a separate Claude agent ("agentic code revi
 
 - The review did not notice that the header overflows at tablet width (721-900 px). I found it myself when I checked the new Privacy link at 721, 768, 900 and 1024 px: in Russian the page was 878 px wide on a 721 px screen. It existed before (771 px) and the 7th link made it worse.
 - R-06 could not be checked at that moment because the InfinityFree domain was not active yet, so I changed the text to a statement that is true in both cases.
-- R-11 and R-12 talk about the logo; later I removed the logo image from the page (my own content decision), so R-11 no longer applies.
+- R-11 and R-12 talk about the logo. Later I removed the logo images (my own content decision) and after that brought the N logo back as an inline SVG in the header, with `aria-hidden="true"` next to the visible name. So there is no logo `<img>` on the page and R-11 does not apply. `img/logo.svg` is still the tab icon, so R-12 is still true.
+- The contrast table in the answer is for the old light theme. After the dark theme I checked the colours again with a small script; the new numbers are in `docs/05_ai_review.md`.
+- The review says 4 projects (AC-05); the final site has 5.
 
 ## Changes made
 

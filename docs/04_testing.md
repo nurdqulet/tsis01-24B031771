@@ -44,9 +44,9 @@ All automated checks passed from the first run, but the checks did not cover eve
 
 ## Manual user testing
 
-The checklist (same for every tester): KK / RU / EN switch, horizontal scroll on the phone, Menu → Projects, language after reload, GitHub link, project screenshots, "what was inconvenient".
+I prepared a checklist for testers: KK / RU / EN switch, horizontal scroll on the phone, Menu → Projects, language after reload, GitHub link, project screenshots, "what was inconvenient".
 
-<!-- MANUAL_TEST_RESULTS -->
+Not done. I did not test the site with another person before the deadline, so there are no results here. This is a gap in my testing: the site was checked only by the automated script, the AI agents and me.
 
 ## Defects and corrections
 

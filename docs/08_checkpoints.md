@@ -20,7 +20,8 @@ I did not have separate one-to-one approval meetings with the teacher. Below is 
 
 ## 04 Quality
 
-- No separate quality review with the teacher. Automated checks, manual test with another person and AI review are in `04_testing.md` and `05_ai_review.md`.
+- No separate quality review with the teacher. Automated checks and AI review are in `04_testing.md` and `05_ai_review.md`.
+- Manual test with another person was not done (see `04_testing.md`).
 
 ## 05 Launch
 

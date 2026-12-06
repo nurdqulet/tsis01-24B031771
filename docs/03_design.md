@@ -76,4 +76,4 @@ Only one value: the chosen language in `localStorage`. No cookies, no forms, no 
 
 ## Reused components
 
-No external libraries or images are used. The font is Medeo Sans (SIL Open Font License), the same as in my design portfolio. It is stored in `src/fonts/`, cut to only the letters the site uses (37 KB); if it does not load, the system font is used. The logo is my own SVG; the screenshots are from my own projects. See [LICENSES.md](../LICENSES.md).
+No external libraries or images are used. The font is Medeo Sans (SIL Open Font License). It is stored in `src/fonts/`, cut to only the letters the site uses (37 KB); if it does not load, the system font is used. The logo is my own SVG; the screenshots are from my own projects. See [LICENSES.md](../LICENSES.md).

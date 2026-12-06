@@ -4,9 +4,9 @@
 | --- | --- | --- | --- |
 | HTML, CSS, JavaScript in `src/` | Written for this project with help of Claude (Anthropic), reviewed by me | Zhaksylyk Nurdaulet | MIT (see below) |
 | `src/img/logo.svg` and the N mark in the header | My own N logo | Zhaksylyk Nurdaulet | MIT |
-| `src/img/tulpar-dashboard.jpg` | Cropped screenshot from our BIS team project report (TulparCredit, Team 4). Cropped so that no names, IIN or contacts are visible | TulparCredit team (I am a member); used with the team's project materials | Course project, shown as part of my own portfolio of study work |
+| `src/img/tulpar-dashboard.jpg` | Cropped screenshot from our BIS team project report (TulparCredit, Team 4). Cropped so that no names, IIN or contacts are visible | TulparCredit team (I am a member); used with the team's project materials | Course project, shown on this site as an example of my study work |
 | `src/img/smart-campus.jpg` | Cropped screenshot from my own Practice #12 report (Smart Campus app built in Bolt.new) | Zhaksylyk Nurdaulet | MIT |
-| `src/img/lost-and-found.jpg` | Screenshot of our Web Development project Lost & Found, which I ran on my computer with made-up test items | Lost & Found team (I am a member) | Course project, shown as part of my own portfolio of study work |
+| `src/img/lost-and-found.jpg` | Screenshot of our Web Development project Lost & Found, which I ran on my computer with made-up test items | Lost & Found team (I am a member) | Course project, shown on this site as an example of my study work |
 | `src/img/photomeet.jpg` | Cropped screenshot from my own Flutter project PhotoMeet (tablet layout) | Zhaksylyk Nurdaulet | MIT |
 | `src/img/mockup-fit.jpg` | Screenshot of my own Figma plugin Mockup Fit in its test page, with a generated test picture (no client work) | Zhaksylyk Nurdaulet | MIT |
 | `src/fonts/MedeoSans-subset.woff2` | Medeo Sans, https://github.com/DNFDEVS/medeo-font. I made a subset with fontTools: only the letters used on the site, weights 400-700 | The Medeo Project Authors (based on Geist and Inter) | SIL Open Font License 1.1, see `src/fonts/OFL-MedeoSans.txt` |
