@@ -53,6 +53,10 @@ async def main():
         title = await page.title()
         check("A-05", "charset, viewport and title", bool(charset and viewport and len(title) > 10), title)
 
+        # screenshots use loading="lazy": scroll them into view so the browser loads them
+        for img in await page.query_selector_all("img"):
+            await img.scroll_into_view_if_needed()
+        await page.wait_for_load_state("networkidle")
         no_alt = await page.evaluate("[...document.images].filter(i => !i.alt || !i.alt.trim()).length")
         broken_img = await page.evaluate("[...document.images].filter(i => !i.complete || i.naturalWidth === 0).length")
         check("A-06", "images have alt and load", no_alt == 0 and broken_img == 0, f"no_alt={no_alt} broken={broken_img}")

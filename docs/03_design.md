@@ -67,6 +67,13 @@ Only one value: the chosen language in `localStorage`. No cookies, no forms, no 
 - Pros: small size (NFR-05), no dependencies to check, I can explain every line.
 - Cons: more CSS written by hand, no ready components.
 
+### D-04. Dark theme with one violet accent (iteration 2)
+
+- Chosen: near-black background (`#0d0d0e`), warm off-white text, violet `#6a2bff` only for buttons and small accents, pill-shaped buttons, big numbers in the intro, a small number (01, 02 ...) above each section title made with a CSS counter.
+- Why: after my review the light version looked empty; I took the visual style I like in my own design work. No content or link from other sites was copied, only the style idea.
+- Pros: more contrast and personality, the same CSS variables, so the change was mostly in `:root`.
+- Cons: violet text is too dark on black, so small violet text uses a lighter `--violet-light` (#b9a2ff); screenshots needed a border to separate them from the dark cards.
+
 ## Reused components
 
 No external libraries, fonts or images are used. The font is the system font of the device. The tab icon is my own SVG; the two screenshots are from my own course reports. See [LICENSES.md](../LICENSES.md).

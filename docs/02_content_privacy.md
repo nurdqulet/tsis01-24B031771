@@ -8,7 +8,7 @@ All texts are in `src/js/translations.js`. Each item exists in all three languag
 | --- | --- | --- | --- | --- | --- |
 | intro | Name, short text about study and interests, 3 short facts (KBTU, languages, technologies) | yes | yes | yes | Me |
 | education | KBTU, SITE, Information Systems, 2024-2028; school, 2024 | yes | yes | yes | Me |
-| subjects | 6 cards: PP1-2, ADS, Web Dev, Databases, Computer Architecture and Networks, math courses | yes | yes | yes | Me (course names from my study plan) |
+| subjects | 6 cards: PP1-2, ADS, Web Dev, Databases, Computer Architecture and Networks, math courses; tools I have worked with and an honest note about my level; what I learn now | yes | yes | yes | Me (course names from my study plan) |
 | activities | Small tools with vibe coding (Figma plugins, Chrome extensions), design and posters, achievements | yes | yes | yes | Me |
 | projects | TulparCredit (BIS team project, my role only), Smart Campus, Figma plugins; 2 screenshots | yes | yes | yes | Me; TulparCredit screenshot is team work |
 | plans | Finish KBTU, front-end, product team, own product | yes | yes | yes | Me |
