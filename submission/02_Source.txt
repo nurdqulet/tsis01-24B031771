@@ -1,2 +1,2 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/nurdqulet/tsis01-24B031771
+Vibe platform project: none. The site was generated in conversations with Claude (claude.ai desktop app and Claude Code), which cannot be shared as a project link. The prompts and full responses are in ai/exchange-01.md ... ai/exchange-06.md and in 03_AI_Evidence.pdf.

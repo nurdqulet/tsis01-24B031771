@@ -9,7 +9,7 @@
 
 ## Links
 
-- Website: {{SITE_URL}}
+- Website: https://nurdaulet-24b031771.free.nf/
 - Repository: https://github.com/nurdqulet/tsis01-24B031771
 - Release: tag `v1.0`
 - Vibe-coding platform: Claude (claude.ai)
