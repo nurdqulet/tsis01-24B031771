@@ -63,3 +63,24 @@ What changed after supervision: see [08_checkpoints.md](08_checkpoints.md).
 ### Backlog change in iteration 1
 
 After the first draft I removed some personal items and an external link from the content. I want the site to be only about my study and technical projects. FR-07 and FR-09 stayed, but AC-05 and AC-08 were changed: projects have no external links, and the only contact is GitHub.
+
+### Backlog changes in iteration 2
+
+- After my own review of the site I removed the logo image, two hobby items that did not describe me well and two projects that were only ideas (DocsLens, Deal Finder). I added design and posters, Figma plugins, TulparCredit and an achievements card (the assignment asks for achievements).
+- I added two real project screenshots. Because of them NFR-05 changed from "page under 100 KB" to "page under 200 KB, screenshots compressed and lazy-loaded" (the page is about 118 KB).
+- From the AI review: a Privacy link in the menu (FR-11), reduced motion and focus outline (NFR-02).
+
+## Traceability
+
+| AC | User story | Requirement | Where in the code | Tests |
+| --- | --- | --- | --- | --- |
+| AC-01 | US-01 | FR-01, FR-02 | `main.js` `setLanguage()`, `translations.js` ru | T-01, T-17 (A-01, A-05, A-12) |
+| AC-02 | US-02 | FR-01, FR-02, NFR-08 | `translations.js` kk, `data-i18n-attr` labels | T-02, T-04, T-05 (A-02) |
+| AC-03 | US-02 | FR-01, FR-02 | `translations.js` en | T-03 (A-03) |
+| AC-04 | US-03 | FR-04 | `index.html` `data-section="education"` | T-06 (A-04) |
+| AC-05 | US-04 | FR-07 | `index.html` `data-section="projects"`, `img/*.jpg` | T-07 (A-06) |
+| AC-06 | US-05 | NFR-01 | `style.css` `@media (max-width: 960px)`, `.js` rules | T-08, T-09, T-10, T-15, T-16 (A-10, A-14) |
+| AC-07 | US-05 | FR-11 | `main.js` mobile menu, `closeMenu()` | T-11 (A-11) |
+| AC-08 | US-06 | FR-09, NFR-03, NFR-04 | `index.html` GitHub link with `rel="noopener noreferrer"` | T-12 (A-08, A-09, A-13) |
+| AC-09 | US-07 | FR-12 | `main.js` `getSavedLang()`, `chooseLanguage()` | T-13 (A-07) |
+| AC-10 | US-08 | FR-10 | `translations.js` `privacy.text` | T-14 (manual) |
