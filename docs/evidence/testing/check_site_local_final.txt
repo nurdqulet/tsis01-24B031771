@@ -12,7 +12,7 @@ A-10kk PASS  no horizontal scroll at 375 px (kk)  scrollWidth=375
 A-10ru PASS  no horizontal scroll at 375 px (ru)  scrollWidth=375
 A-10en PASS  no horizontal scroll at 375 px (en)  scrollWidth=375
 A-14   PASS  no horizontal scroll at 768 px (kk/ru/en)  scrollWidth=[768, 768, 768]
-A-11   PASS  mobile menu goes to Projects and closes  top=77 closed=True
+A-11   PASS  mobile menu goes to Projects and closes  top=100 closed=True
 A-12   PASS  no console errors, no 4xx/5xx, no http requests  errors=[] bad=[] http=[]
 
 16 passed, 0 failed

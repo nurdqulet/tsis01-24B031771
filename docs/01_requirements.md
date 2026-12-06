@@ -67,7 +67,8 @@ After the first draft I removed some personal items and an external link from th
 ### Backlog changes in iteration 2
 
 - After my own review of the site I removed the logo image, two hobby items that did not describe me well and two projects that were only ideas (DocsLens, Deal Finder). I added design and posters, Figma plugins, TulparCredit and an achievements card (the assignment asks for achievements).
-- I added two real project screenshots. Because of them NFR-05 changed from "page under 100 KB" to "page under 200 KB, screenshots compressed and lazy-loaded" (the page is about 185 KB with 5 screenshots).
+- I added two real project screenshots. Because of them NFR-05 changed from "page under 100 KB" to "page under 200 KB, screenshots compressed and lazy-loaded" (the page was about 185 KB with 5 screenshots).
+- I switched the site font to Medeo Sans, the font of my design portfolio, so the site looks like my other work. To keep the page light I cut the font to only the letters used on the site (Latin, Russian, Kazakh) and weights 400-700: 37 KB instead of 103 KB. With it the page is about 223 KB, so NFR-05 changed to "page under 250 KB".
 - From the AI review: a Privacy link in the menu (FR-11), reduced motion and focus outline (NFR-02).
 
 ## Traceability

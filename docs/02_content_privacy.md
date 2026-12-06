@@ -47,7 +47,7 @@ No information or photos about other people are published. The team project is d
 | Risk | How I reduced it |
 | --- | --- |
 | Oversharing | Only study and project info. No phone, address, email, grades, documents or photos. Checked by a search in the code before release (see tests T-12). |
-| Copyright | No external images, fonts or libraries. The tab icon and code are made for this project; the screenshots are from my own course work. LICENSES.md lists everything. |
+| Copyright | No external images or libraries. The font Medeo Sans is free (SIL Open Font License) and stored on my hosting, not loaded from another site. The tab icon and code are made for this project; the screenshots are from my own course work. LICENSES.md lists everything. |
 | False claims | AI suggested some texts about me; I removed parts that I did not want or that were not exact. After my review I removed two projects (DocsLens, Deal Finder) that were only ideas, and changed the achievements to facts I can prove (the TulparCredit report lists my 11 tests). |
 | Bias in generated text | AI first wrote more "selling" texts; I asked for simple, neutral texts. I checked that the three languages say the same thing and do not exaggerate. |
 | Account security | No passwords, tokens or hosting logins in the repository or its history. The InfinityFree and GitHub accounts use my own passwords that are not in any file. No login on the site. |

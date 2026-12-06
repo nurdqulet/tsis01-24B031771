@@ -9,7 +9,8 @@
 | `src/img/lost-and-found.jpg` | Screenshot of our Web Development project Lost & Found, which I ran on my computer with made-up test items | Lost & Found team (I am a member) | Course project, shown as part of my own portfolio of study work |
 | `src/img/photomeet.jpg` | Cropped screenshot from my own Flutter project PhotoMeet (tablet layout) | Zhaksylyk Nurdaulet | MIT |
 | `src/img/mockup-fit.jpg` | Screenshot of my own Figma plugin Mockup Fit in its test page, with a generated test picture (no client work) | Zhaksylyk Nurdaulet | MIT |
-| Fonts | System fonts of the visitor's device (`system-ui`, Segoe UI, Roboto, Arial), not included in the repository | Device vendors | Not distributed |
+| `src/fonts/MedeoSans-subset.woff2` | Medeo Sans, https://github.com/DNFDEVS/medeo-font. I made a subset with fontTools: only the letters used on the site, weights 400-700 | The Medeo Project Authors (based on Geist and Inter) | SIL Open Font License 1.1, see `src/fonts/OFL-MedeoSans.txt` |
+| Fallback fonts | System fonts of the visitor's device (`system-ui`, Segoe UI, Roboto, Arial), not included in the repository | Device vendors | Not distributed |
 | Diagrams in `docs/diagrams/` | Made for this project (Mermaid sources, SVG wireframes) | Zhaksylyk Nurdaulet | MIT |
 | Mermaid CLI (only used on my computer to make PNG from .mmd) | https://github.com/mermaid-js/mermaid-cli | Mermaid contributors | MIT |
 | Course template structure | TSIS #01 template from the course | Course teacher | Used as required by the course |

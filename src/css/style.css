@@ -1,3 +1,12 @@
+/* Medeo Sans (SIL Open Font License, see fonts/OFL-MedeoSans.txt).
+   Only the letters used on this site (Latin, Russian, Kazakh), weights 400-700. */
+@font-face {
+  font-family: "Medeo Sans";
+  src: url("../fonts/MedeoSans-subset.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
 /* Colors and sizes */
 :root {
   /* Dark theme: near-black background, warm off-white text, one violet accent */
@@ -13,7 +22,7 @@
   --border: #2a2a2e;
   --radius: 18px;
   --header-height: 64px;
-  --font: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font: "Medeo Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
