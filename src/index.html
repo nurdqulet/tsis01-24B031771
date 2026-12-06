@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">Nurdaulet Zhaksylyk — Information Systems student</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Personal page of Nurdaulet Zhaksylyk, Information Systems student at KBTU.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="#intro" aria-label="Nurdaulet — home">
+        <img src="img/logo.svg" alt="Letter N logo of Nurdaulet" width="32" height="32">
+        <span>Nurdaulet</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
+        <a href="#activities" data-i18n="nav.activities">Activities</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#plans" data-i18n="nav.plans">Plans</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:nav.langLabel">
+        <button type="button" data-testid="lang-kk" data-lang="kk" lang="kk">KK</button>
+        <button type="button" data-testid="lang-ru" data-lang="ru" lang="ru">RU</button>
+        <button type="button" data-testid="lang-en" data-lang="en" lang="en">EN</button>
+      </div>
+
+      <button type="button" class="menu-btn" data-testid="menu" aria-controls="nav" aria-expanded="false">
+        <span data-i18n="nav.menu">Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="intro" class="intro" data-section="intro">
+      <div class="container intro__grid">
+        <div>
+          <p class="intro__hello" data-i18n="intro.hello">Hi, I'm</p>
+          <h1 class="intro__name" data-i18n="intro.name">Nurdaulet</h1>
+          <p class="intro__text" data-i18n="intro.text">I study Information Systems at KBTU in Almaty.</p>
+          <a class="btn" href="#projects" data-i18n="intro.cta">See my projects</a>
+        </div>
+        <img class="intro__logo" src="img/logo.svg" alt="Large letter N logo in black and violet" width="220" height="220">
+      </div>
+    </section>
+
+    <section id="education" class="section reveal" data-section="education">
+      <div class="container">
+        <h2 data-i18n="education.title">Education</h2>
+        <div class="cards cards--2">
+          <article class="card">
+            <h3 data-i18n="education.kbtu.title">Kazakh-British Technical University (KBTU)</h3>
+            <p data-i18n="education.kbtu.text">Bachelor's degree, Information Systems.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="education.school.title">School</h3>
+            <p data-i18n="education.school.text">Secondary school, finished in 2024.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="subjects" class="section reveal" data-section="subjects">
+      <div class="container">
+        <h2 data-i18n="subjects.title">Completed subjects</h2>
+        <p class="lead" data-i18n="subjects.intro">Some of the courses I have already completed at KBTU:</p>
+        <div class="cards cards--3">
+          <article class="card"><h3 data-i18n="subjects.pp.title"></h3><p data-i18n="subjects.pp.text"></p></article>
+          <article class="card"><h3 data-i18n="subjects.ads.title"></h3><p data-i18n="subjects.ads.text"></p></article>
+          <article class="card"><h3 data-i18n="subjects.web.title"></h3><p data-i18n="subjects.web.text"></p></article>
+          <article class="card"><h3 data-i18n="subjects.db.title"></h3><p data-i18n="subjects.db.text"></p></article>
+          <article class="card"><h3 data-i18n="subjects.net.title"></h3><p data-i18n="subjects.net.text"></p></article>
+          <article class="card"><h3 data-i18n="subjects.math.title"></h3><p data-i18n="subjects.math.text"></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="activities" class="section reveal" data-section="activities">
+      <div class="container">
+        <h2 data-i18n="activities.title">Hobbies and activities</h2>
+        <div class="cards cards--3">
+          <article class="card"><h3 data-i18n="activities.pet.title"></h3><p data-i18n="activities.pet.text"></p></article>
+          <article class="card"><h3 data-i18n="activities.english.title"></h3><p data-i18n="activities.english.text"></p></article>
+          <article class="card"><h3 data-i18n="activities.free.title"></h3><p data-i18n="activities.free.text"></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal" data-section="projects">
+      <div class="container">
+        <h2 data-i18n="projects.title">Projects</h2>
+        <div class="cards cards--2">
+          <article class="card"><h3 data-i18n="projects.is.title"></h3><p data-i18n="projects.is.text"></p></article>
+          <article class="card"><h3 data-i18n="projects.campus.title"></h3><p data-i18n="projects.campus.text"></p></article>
+          <article class="card"><h3 data-i18n="projects.docslens.title"></h3><p data-i18n="projects.docslens.text"></p></article>
+          <article class="card"><h3 data-i18n="projects.deals.title"></h3><p data-i18n="projects.deals.text"></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="plans" class="section reveal" data-section="plans">
+      <div class="container">
+        <h2 data-i18n="plans.title">Future plans</h2>
+        <p class="lead" data-i18n="plans.text"></p>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal" data-section="contact">
+      <div class="container">
+        <h2 data-i18n="contact.title">Contact</h2>
+        <p class="lead" data-i18n="contact.text"></p>
+        <div class="contact-links">
+          <a class="btn" href="https://github.com/{{GITHUB}}" target="_blank" rel="noopener noreferrer" data-i18n="contact.github">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section section--muted reveal" data-section="privacy">
+      <div class="container">
+        <h2 data-i18n="privacy.title">Privacy</h2>
+        <p data-i18n="privacy.text"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p data-i18n="footer.text">Made for the Software Engineering course at KBTU, 2026.</p>
+    </div>
+  </footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
