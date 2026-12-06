@@ -1,0 +1,18 @@
+sequenceDiagram
+    actor Visitor
+    participant Button as Language button (KK/RU/EN)
+    participant Main as main.js
+    participant Dict as translations.js
+    participant DOM as Page (DOM)
+    participant Storage as localStorage
+
+    Visitor->>Button: click RU
+    Button->>Main: setLanguage("ru")
+    Main->>Dict: TRANSLATIONS["ru"]
+    Dict-->>Main: texts for ru
+    Main->>DOM: set html lang="ru"
+    Main->>DOM: replace text of every [data-i18n] element
+    Main->>DOM: update title and meta description
+    Main->>DOM: mark RU button aria-pressed="true"
+    Main->>Storage: save "ru" (try/catch)
+    DOM-->>Visitor: page shown in Russian

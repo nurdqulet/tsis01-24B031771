@@ -1,0 +1,20 @@
+flowchart LR
+    subgraph Browser
+        HTML["index.html<br/>8 sections with data-section<br/>elements with data-i18n"]
+        CSS["css/style.css<br/>layout, colors, mobile rules"]
+        MAIN["js/main.js<br/>setLanguage(), menu, scroll animation"]
+        TR["js/translations.js<br/>TRANSLATIONS { kk, ru, en }"]
+        LS[("localStorage<br/>key: lang")]
+        IMG["img/logo.svg"]
+    end
+    subgraph Hosting["InfinityFree (HTTPS)"]
+        HT["htdocs/ (copy of src/)"]
+    end
+    HT -->|serves files| HTML
+    HTML --> CSS
+    HTML --> IMG
+    HTML --> TR
+    HTML --> MAIN
+    MAIN -->|reads texts| TR
+    MAIN -->|changes text and lang| HTML
+    MAIN -->|save / read language| LS

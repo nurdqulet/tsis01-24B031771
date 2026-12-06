@@ -1,0 +1,12 @@
+flowchart LR
+    V(("Visitor"))
+    T(("Teacher"))
+    V --> UC1["Switch language KK / RU / EN"]
+    V --> UC2["Read intro, education, subjects"]
+    V --> UC3["Read activities, projects, plans"]
+    V --> UC4["Open GitHub profile"]
+    V --> UC5["Read privacy statement"]
+    V --> UC6["Use mobile menu"]
+    T --> UC2
+    T --> UC3
+    T --> UC1
