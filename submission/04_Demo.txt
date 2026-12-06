@@ -1,4 +1,9 @@
-URL: https://
+URL: https://nurdaulet-24b031771.free.nf/
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required (the site has no login)
 Known limitations:
+- InfinityFree subdomain needed a long time to become active after the account was created; hosted checks were done after that.
+- InfinityFree may add its own anti-bot cookie on the first visit; the site itself sets no cookies (stated in the Privacy block).
+- Without JavaScript the page is shown only in English (language buttons need JavaScript).
+- If JavaScript stops in the middle of main.js, some sections can stay hidden; only JavaScript fully off is covered.
+- Automated checks compare texts with the dictionary; translation quality was checked only by me.
