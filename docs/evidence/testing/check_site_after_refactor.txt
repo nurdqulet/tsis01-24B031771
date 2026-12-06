@@ -1,0 +1,16 @@
+A-01   PASS  switch to ru  lang=ru wrong=[] title_ok=True
+A-02   PASS  switch to kk  lang=kk wrong=[] title_ok=True
+A-03   PASS  switch to en  lang=en wrong=[] title_ok=True
+A-04   PASS  all data-section blocks exist  missing=[]
+A-05   PASS  charset, viewport and title  Nurdaulet Zhaksylyk — Information Systems student
+A-06   PASS  images have alt and load  no_alt=0 broken=0
+A-07   PASS  language remembered after reload  
+A-08   PASS  no private data in page  found=[]
+A-09   PASS  external links use https  links=['https://github.com/nurdqulet']
+A-10kk PASS  no horizontal scroll at 375 px (kk)  scrollWidth=375
+A-10ru PASS  no horizontal scroll at 375 px (ru)  scrollWidth=375
+A-10en PASS  no horizontal scroll at 375 px (en)  scrollWidth=375
+A-11   PASS  mobile menu goes to Projects and closes  top=-15 closed=True
+A-12   PASS  no console errors, no 4xx/5xx, no http requests  errors=[] bad=[] http=[]
+
+14 passed, 0 failed

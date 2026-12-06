@@ -4,11 +4,12 @@
   --text: #2b2b2b;
   --muted: #6b6b6b;
   --violet: #6a2bff;
-  --violet-light: #f1ebff;
+  --violet-dark: #5420d6;
   --bg: #ffffff;
   --bg-muted: #f7f7f8;
   --border: #e6e6e9;
   --radius: 14px;
+  --header-height: 64px;
   --font: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
 
@@ -56,7 +57,7 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
   display: flex;
   align-items: center;
   gap: 20px;
-  height: 64px;
+  height: var(--header-height);
 }
 
 .logo {
@@ -72,32 +73,26 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
 .nav a { color: var(--text); text-decoration: none; font-size: 0.95rem; }
 .nav a:hover { color: var(--violet); }
 
-.lang { display: flex; gap: 4px; }
-.lang button {
+/* Language buttons and the Menu button share one small button style */
+.lang button,
+.menu-btn {
   border: 1px solid var(--border);
-  background: #fff;
+  background: var(--bg);
   border-radius: 8px;
   padding: 6px 10px;
   font: inherit;
   font-size: 0.85rem;
   cursor: pointer;
 }
+
+.lang { display: flex; gap: 4px; }
 .lang button[aria-pressed="true"] {
   background: var(--violet);
   border-color: var(--violet);
   color: #fff;
 }
 
-.menu-btn {
-  display: none;
-  border: 1px solid var(--border);
-  background: #fff;
-  border-radius: 8px;
-  padding: 6px 10px;
-  font: inherit;
-  font-size: 0.85rem;
-  cursor: pointer;
-}
+.menu-btn { display: none; } /* shown only on mobile, see the media query */
 
 /* Intro */
 .intro { padding: 80px 0 60px; }
@@ -122,11 +117,9 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
   font-weight: 600;
   margin-top: 10px;
 }
-.btn:hover { background: #5420d6; }
-.btn--ghost { background: transparent; color: var(--violet); border: 1px solid var(--violet); }
-.btn--ghost:hover { background: var(--violet-light); }
+.btn:hover { background: var(--violet-dark); }
 
-/* Sections */
+/* Sections and cards */
 .section { padding: 56px 0; }
 .section--muted { background: var(--bg-muted); }
 .lead { font-size: 1.1rem; max-width: 720px; }
@@ -139,14 +132,13 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 20px;
-  background: #fff;
+  background: var(--bg);
 }
 .card p { margin: 0; }
 
-.link { display: inline-block; margin-top: 10px; color: var(--violet); font-weight: 600; }
-
 .contact-links { display: flex; gap: 12px; flex-wrap: wrap; }
 
+/* Footer */
 .footer {
   border-top: 1px solid var(--border);
   padding: 24px 0;
@@ -170,17 +162,17 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
   .nav { order: 1; width: 100%; flex-wrap: wrap; gap: 4px 16px; margin-left: 0; }
 
   /* With JS: the links hide behind the Menu button */
-  .js .header__row { flex-wrap: nowrap; height: 64px; padding-top: 0; padding-bottom: 0; }
+  .js .header__row { flex-wrap: nowrap; height: var(--header-height); padding-top: 0; padding-bottom: 0; }
   .js .menu-btn { display: block; }
   .js .nav {
     display: none;
     position: absolute;
-    top: 64px;
+    top: var(--header-height);
     left: 0;
     right: 0;
     flex-direction: column;
     gap: 0;
-    background: #fff;
+    background: var(--bg);
     border-bottom: 1px solid var(--border);
   }
   .js .nav a { padding: 14px 20px; border-top: 1px solid var(--border); }

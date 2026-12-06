@@ -12,7 +12,7 @@ const TRANSLATIONS = {
     "nav.contact": "Contact",
     "nav.menu": "Menu",
     "nav.langLabel": "Language",
-    "nav.label": "Main",
+    "nav.label": "Main navigation",
     "skip.link": "Skip to content",
     "logo.label": "Nurdaulet — home",
     "logo.alt": "Letter N logo of Nurdaulet",

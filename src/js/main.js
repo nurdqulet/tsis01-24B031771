@@ -3,14 +3,20 @@
 // Tell the CSS that JavaScript works. Without this class nothing is hidden.
 document.documentElement.classList.add("js");
 
-const SUPPORTED = ["kk", "ru", "en"];
+const SUPPORTED_LANGS = ["kk", "ru", "en"];
 const DEFAULT_LANG = "en";
 const STORAGE_KEY = "lang";
+
+const langButtons = document.querySelectorAll(".lang button");
+const menuBtn = document.querySelector(".menu-btn");
+const nav = document.getElementById("nav");
+
+// ---------- language ----------
 
 function getSavedLang() {
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
-    return SUPPORTED.includes(saved) ? saved : null;
+    return SUPPORTED_LANGS.includes(saved) ? saved : null;
   } catch (e) {
     return null; // storage can be blocked, then we just use the default
   }
@@ -24,51 +30,63 @@ function saveLang(lang) {
   }
 }
 
-function setLanguage(lang) {
-  if (!SUPPORTED.includes(lang)) lang = DEFAULT_LANG;
-  const dict = TRANSLATIONS[lang];
-
-  document.documentElement.lang = lang;
-
+// Text inside elements: <p data-i18n="key">
+// This also updates <title>, because it has data-i18n="meta.title".
+function translateTexts(dict) {
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
     if (dict[key] !== undefined) el.textContent = dict[key];
   });
+}
 
-  // attributes, format "attr:key"
+// Attributes: <img data-i18n-attr="alt:key">, format "attr:key"
+function translateAttributes(dict) {
   document.querySelectorAll("[data-i18n-attr]").forEach((el) => {
     const [attr, key] = el.getAttribute("data-i18n-attr").split(":");
     if (dict[key] !== undefined) el.setAttribute(attr, dict[key]);
   });
+}
 
-  document.title = dict["meta.title"];
-
-  document.querySelectorAll(".lang button").forEach((btn) => {
+// Mark the active language button, so it is highlighted and screen readers know it
+function markActiveButton(lang) {
+  langButtons.forEach((btn) => {
     btn.setAttribute("aria-pressed", btn.dataset.lang === lang ? "true" : "false");
   });
+}
 
+function setLanguage(lang) {
+  if (!SUPPORTED_LANGS.includes(lang)) lang = DEFAULT_LANG;
+  const dict = TRANSLATIONS[lang];
+
+  document.documentElement.lang = lang;
+  translateTexts(dict);
+  translateAttributes(dict);
+  markActiveButton(lang);
   saveLang(lang);
 }
 
-document.querySelectorAll(".lang button").forEach((btn) => {
+langButtons.forEach((btn) => {
   btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
 });
 
-// mobile menu
-const menuBtn = document.querySelector(".menu-btn");
-const nav = document.getElementById("nav");
+// ---------- mobile menu ----------
+
+function closeMenu() {
+  nav.classList.remove("nav--open");
+  menuBtn.setAttribute("aria-expanded", "false");
+}
 
 menuBtn.addEventListener("click", () => {
-  const open = nav.classList.toggle("nav--open");
-  menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  const isOpen = nav.classList.toggle("nav--open");
+  menuBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
 });
 
+// after a link is clicked, close the menu so the section is visible
 nav.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    nav.classList.remove("nav--open");
-    menuBtn.setAttribute("aria-expanded", "false");
-  });
+  link.addEventListener("click", closeMenu);
 });
+
+// ---------- scroll animation ----------
 
 // show sections when they appear on screen
 const sections = document.querySelectorAll(".reveal");
@@ -80,10 +98,11 @@ if ("IntersectionObserver" in window) {
         observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.1 });
-  sections.forEach((s) => observer.observe(s));
+  }, { threshold: 0.1 }); // 0.1 = when 10% of the section is visible
+  sections.forEach((section) => observer.observe(section));
 } else {
-  sections.forEach((s) => s.classList.add("visible"));
+  // old browsers: just show everything
+  sections.forEach((section) => section.classList.add("visible"));
 }
 
 setLanguage(getSavedLang() || DEFAULT_LANG);
