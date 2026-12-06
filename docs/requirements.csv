@@ -1,1 +1,39 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language (KK/RU/EN) on every main page,high,1
+FR-02,FR,,Switching language changes the html lang attribute to kk/ru/en,high,1
+FR-03,FR,,Home block shows my name and a short introduction,high,1
+FR-04,FR,,Education block shows KBTU and major and my previous school,high,1
+FR-05,FR,,Subjects block lists completed subjects with short accurate descriptions,high,1
+FR-06,FR,,Activities block shows hobbies and extracurricular activities,medium,1
+FR-07,FR,,Projects block shows projects; links only when safe to publish,high,1
+FR-08,FR,,Plans block shows future study and career plans,medium,1
+FR-09,FR,,Contact block gives a contact method without phone or email,high,1
+FR-10,FR,,Privacy block explains what the site stores and what is not published,high,1
+FR-11,FR,,Navigation links lead to every block; on mobile they are in a menu,high,1
+FR-12,FR,,Site remembers the chosen language on the next visit,low,2
+NFR-01,NFR,,Responsive: no horizontal scrolling on a 375 px wide screen,high,1
+NFR-02,NFR,,Accessibility: every image has alt text; buttons work with keyboard; semantic HTML,high,1
+NFR-03,NFR,,Privacy: no phone number home address grades or documents are published,high,1
+NFR-04,NFR,,Security: site served over HTTPS; no http assets; no secrets in the repository,high,2
+NFR-05,NFR,,Performance: no frameworks; whole page under 100 KB,medium,1
+NFR-06,NFR,,Maintainability: all texts in js/translations.js separate from HTML and CSS,medium,1
+NFR-07,NFR,,Usability: language buttons are visible at all times on desktop and mobile,high,1
+NFR-08,NFR,,Encoding: UTF-8 is used and Kazakh letters display correctly on the deployed site,high,2
+US-01,US,FR-01,As a visitor I want to read the site in Russian,high,1
+AC-01,AC,US-01,"Given the home page, When I click RU, Then all text is in Russian and html lang is ru",high,1
+US-02,US,FR-01,As a Kazakh-speaking visitor I want to read the site in Kazakh,high,1
+AC-02,AC,US-02,"Given the home page, When I click KK, Then all text is in Kazakh with correct letters and html lang is kk",high,1
+AC-03,AC,US-02,"Given the site in Kazakh, When I click EN, Then all text is in English and html lang is en",high,1
+US-03,US,FR-04,As a teacher I want to see where Nurdaulet studies,high,1
+AC-04,AC,US-03,"Given the home page, When I open Education, Then I see KBTU, the Information Systems major and the school",high,1
+US-04,US,FR-07,As a possible client I want to see projects and open the portfolio,high,1
+AC-05,AC,US-04,"Given the Projects block, When I click Open portfolio, Then the portfolio opens over HTTPS in a new tab",high,1
+US-05,US,FR-11,As a phone user I want to move around the site easily,high,1
+AC-06,AC,US-05,"Given a 375 px wide screen, When I scroll the page, Then there is no horizontal scrolling",high,1
+AC-07,AC,US-05,"Given a 375 px wide screen, When I tap Menu and then Projects, Then the page goes to Projects and the menu closes",high,1
+US-06,US,FR-09,As a visitor I want to contact Nurdaulet without seeing his private data,high,1
+AC-08,AC,US-06,"Given the Contact block, When I read it, Then I see GitHub and portfolio links and no phone or email",high,1
+US-07,US,FR-12,As a returning visitor I want the site to keep my language,low,2
+AC-09,AC,US-07,"Given I chose RU before, When I reload the page, Then the site opens in Russian",low,2
+US-08,US,FR-10,As a visitor I want to know what data the site keeps,medium,1
+AC-10,AC,US-08,"Given the Privacy block, When I read it, Then it says there are no forms cookies or analytics and only the language is saved",medium,1
