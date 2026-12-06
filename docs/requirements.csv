@@ -15,7 +15,7 @@ NFR-01,NFR,,Responsive: no horizontal scrolling on a 375 px wide screen,high,1
 NFR-02,NFR,,Accessibility: every image has alt text; buttons work with keyboard; semantic HTML,high,1
 NFR-03,NFR,,Privacy: no phone number home address grades or documents are published,high,1
 NFR-04,NFR,,Security: site served over HTTPS; no http assets; no secrets in the repository,high,2
-NFR-05,NFR,,Performance: no frameworks; whole page under 100 KB,medium,1
+NFR-05,NFR,,Performance: no frameworks; whole page under 200 KB (screenshots are compressed JPEG and lazy-loaded),medium,2
 NFR-06,NFR,,Maintainability: all texts in js/translations.js separate from HTML and CSS,medium,1
 NFR-07,NFR,,Usability: language buttons are visible at all times on desktop and mobile,high,1
 NFR-08,NFR,,Encoding: UTF-8 is used and Kazakh letters display correctly on the deployed site,high,2
