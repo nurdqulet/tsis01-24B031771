@@ -26,13 +26,14 @@ Static website, no backend and no database. Files in `src/`:
 | `css/style.css` | All styles. Desktop first, mobile rules in `@media (max-width: 960px)`. |
 | `js/translations.js` | All texts: object `TRANSLATIONS` with keys `kk`, `ru`, `en`. Same keys in each language. |
 | `js/main.js` | `setLanguage(lang)`, mobile menu, scroll animation. |
-| `img/logo.svg` | Simple "N" logo, my own SVG. |
+| `img/logo.svg` | Simple "N" icon, used only as the browser tab icon (favicon). |
+| `img/*.jpg` | Two compressed project screenshots, `loading="lazy"`. |
 
 The hosting (InfinityFree) only serves these files over HTTPS. The content of `src/` is uploaded to `htdocs/`.
 
 ## Navigation
 
-- Header is sticky. It has the logo (link to the top), links to 6 blocks and 3 language buttons.
+- Header is sticky. It has my name (link to the top), links to 7 blocks and 3 language buttons. (A logo image was removed after my review: it did not add information.)
 - On screens up to 960 px the links are hidden behind the "Menu" button (`data-testid="menu"`). The language buttons stay visible outside the menu, so the visitor can always change the language.
 - After a link in the mobile menu is clicked, the menu closes.
 
@@ -68,4 +69,4 @@ Only one value: the chosen language in `localStorage`. No cookies, no forms, no 
 
 ## Reused components
 
-No external libraries, fonts or images are used. The font is the system font of the device. The logo is my own SVG. See [LICENSES.md](../LICENSES.md).
+No external libraries, fonts or images are used. The font is the system font of the device. The tab icon is my own SVG; the two screenshots are from my own course reports. See [LICENSES.md](../LICENSES.md).
