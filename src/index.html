@@ -14,6 +14,7 @@
   <header class="header">
     <div class="container header__row">
       <a class="logo" href="#intro" aria-label="Nurdaulet — home" data-i18n-attr="aria-label:logo.label">
+        <svg class="logo__mark" viewBox="200 340 624 344" aria-hidden="true" focusable="false"><path class="logo__leg" d="M209.66 672L297.06 431.88A112 112 0 0 1 312.6 403.11L408.75 499.26L345.87 672Z"/><path class="logo__leg" d="M678.13 352L814.34 352L726.94 592.12A112 112 0 0 1 711.4 620.89L615.25 524.74Z"/><path class="logo__diag" d="M312.6 403.11A112 112 0 0 1 481.5 390.99L711.4 620.89A112 112 0 0 1 542.5 633.01Z"/></svg>
         <span>Nurdaulet</span>
       </a>
 
@@ -41,7 +42,7 @@
 
   <main id="main">
     <section id="intro" class="intro" data-section="intro">
-      <div class="container intro__grid">
+      <div class="container">
         <div>
           <p class="badge"><span class="badge__dot"></span><span data-i18n="intro.badge">Information Systems student at KBTU</span></p>
           <p class="intro__hello" data-i18n="intro.hello">Hi, I'm</p>
@@ -49,11 +50,6 @@
           <p class="intro__text" data-i18n="intro.text">I study Information Systems at KBTU in Almaty. I'm interested in web development and in building small tools that make everyday tasks easier.</p>
           <a class="btn" href="#projects" data-i18n="intro.cta">See my projects</a>
         </div>
-        <ul class="facts stats">
-          <li><strong>10</strong> <span data-i18n="intro.fact1">courses completed at KBTU</span></li>
-          <li><strong>3</strong> <span data-i18n="intro.fact2">projects: study and personal</span></li>
-          <li><strong>3</strong> <span data-i18n="intro.fact3">languages of this site</span></li>
-        </ul>
       </div>
     </section>
 
@@ -114,9 +110,11 @@
       <div class="container">
         <h2 data-i18n="projects.title">Projects</h2>
         <div class="cards cards--3">
-          <article class="card card--project"><img class="card__img" src="img/tulpar-dashboard.jpg" alt="TulparCredit client dashboard: loan application form, repayment charts and my loans table" data-i18n-attr="alt:projects.is.imgAlt" width="900" height="612" loading="lazy"><ul class="tags"><li data-i18n="projects.is.tag1">Course</li><li data-i18n="projects.is.tag2">Team</li><li data-i18n="projects.is.tag3">System analyst</li></ul><h3 data-i18n="projects.is.title">TulparCredit, team project in Basics of Information Systems</h3><p data-i18n="projects.is.text">A microfinance information system for loan applications and repayments. My role was systems analysis and requirements: I wrote the repayment rules, the rules block on the dashboard and the ER diagram of 25 tables.</p></article>
-          <article class="card card--project"><img class="card__img" src="img/smart-campus.jpg" alt="Smart Campus app: choose a room, start time and duration, then check availability" data-i18n-attr="alt:projects.campus.imgAlt" width="656" height="640" loading="lazy"><ul class="tags"><li data-i18n="projects.campus.tag1">Course</li><li data-i18n="projects.campus.tag2">Bolt.new</li><li data-i18n="projects.campus.tag3">Web app</li></ul><h3 data-i18n="projects.campus.title">Smart Campus (course practice)</h3><p data-i18n="projects.campus.text">A room availability app that I build step by step in Bolt.new during Software Engineering practices.</p></article>
-          <article class="card card--project"><ul class="tags"><li data-i18n="projects.figma.tag1">Personal</li><li data-i18n="projects.figma.tag2">JavaScript</li><li data-i18n="projects.figma.tag3">Figma</li></ul><h3 data-i18n="projects.figma.title">Plugins for Figma</h3><p data-i18n="projects.figma.text">Small plugins for Figma that do routine steps with images for me. I make them with vibe coding and use them myself.</p></article>
+          <article class="card card--project"><img class="card__img" src="img/tulpar-dashboard.jpg" alt="TulparCredit client dashboard: loan application form, repayment charts and my loans table" data-i18n-attr="alt:projects.is.imgAlt" width="720" height="490" loading="lazy"><ul class="tags"><li data-i18n="projects.is.tag1">Course</li><li data-i18n="projects.is.tag2">Team</li><li data-i18n="projects.is.tag3">System analyst</li></ul><h3 data-i18n="projects.is.title">TulparCredit, team project in Basics of Information Systems</h3><p data-i18n="projects.is.text">A microfinance information system for loan applications and repayments, made by a team of students.</p><p class="card__role" data-i18n="projects.is.role">My part: systems analysis and requirements. I wrote the repayment rules, the rules block on the dashboard and the ER diagram of 25 tables.</p></article>
+          <article class="card card--project"><img class="card__img" src="img/smart-campus.jpg" alt="Smart Campus app: choose a room, start time and duration, then check availability" data-i18n-attr="alt:projects.campus.imgAlt" width="520" height="507" loading="lazy"><ul class="tags"><li data-i18n="projects.campus.tag1">Course</li><li data-i18n="projects.campus.tag2">Bolt.new</li><li data-i18n="projects.campus.tag3">Web app</li></ul><h3 data-i18n="projects.campus.title">Smart Campus (course practice)</h3><p data-i18n="projects.campus.text">A room availability app that I build step by step in Bolt.new during Software Engineering practices.</p><p class="card__role" data-i18n="projects.campus.role">My part: I gave Bolt.new step-by-step prompts, checked every version in the browser and asked it to fix what was wrong.</p></article>
+          <article class="card card--project"><img class="card__img" src="img/lost-and-found.jpg" alt="Lost &amp; Found items page: search, filters by type, category and status, and cards of lost and found items" data-i18n-attr="alt:projects.lf.imgAlt" width="720" height="372" loading="lazy"><ul class="tags"><li data-i18n="projects.lf.tag1">Course</li><li data-i18n="projects.lf.tag2">Angular</li><li data-i18n="projects.lf.tag3">Django REST</li></ul><h3 data-i18n="projects.lf.title">Lost &amp; Found, Web Development course project</h3><p data-i18n="projects.lf.text">A website for students where you post lost and found things, search them by type, category and status, and mark an item as returned.</p><p class="card__role" data-i18n="projects.lf.role">My part: I put the Angular frontend and the Django REST backend into one repository, connected the pages to the API with JWT login and checked the requests in Postman.</p></article>
+          <article class="card card--project"><img class="card__img" src="img/photomeet.jpg" alt="PhotoMeet on a tablet: search, category chips and a grid of photo events" data-i18n-attr="alt:projects.pm.imgAlt" width="720" height="343" loading="lazy"><ul class="tags"><li data-i18n="projects.pm.tag1">Course</li><li data-i18n="projects.pm.tag2">Flutter</li><li data-i18n="projects.pm.tag3">Mobile</li></ul><h3 data-i18n="projects.pm.title">PhotoMeet, Flutter lab</h3><p data-i18n="projects.pm.text">A mobile app for finding and joining photo walks and workshops: events, favourites and profile tabs.</p><p class="card__role" data-i18n="projects.pm.role">My part: I built the app myself with an AI assistant: search and category filters, a form with checks, light and dark themes, a list on phones and a grid on tablets.</p></article>
+          <article class="card card--project"><img class="card__img" src="img/mockup-fit.jpg" alt="Mockup Fit plugin panel: a test picture fitted into a tilted screen shape with four corner handles" data-i18n-attr="alt:projects.mf.imgAlt" width="460" height="551" loading="lazy"><ul class="tags"><li data-i18n="projects.mf.tag1">Personal</li><li data-i18n="projects.mf.tag2">JavaScript</li><li data-i18n="projects.mf.tag3">Figma</li></ul><h3 data-i18n="projects.mf.title">Mockup Fit, mini plugin for Figma</h3><p data-i18n="projects.mf.text">Puts a picture into a mockup shape with the right perspective: a round watch face, a phone screen at an angle, or a flat cover.</p><p class="card__role" data-i18n="projects.mf.role">My part: the idea, the panel design and testing on my own mockups. The code I wrote with an AI assistant. I use it in my design work.</p></article>
         </div>
       </div>
     </section>

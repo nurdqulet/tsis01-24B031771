@@ -10,15 +10,15 @@ All texts are in `src/js/translations.js`. Each item exists in all three languag
 | education | KBTU, SITE, Information Systems, 2024-2028; school, 2024 | yes | yes | yes | Me |
 | subjects | 6 cards: PP1-2, ADS, Web Dev, Databases, Computer Architecture and Networks, math courses; tools I have worked with and an honest note about my level; what I learn now | yes | yes | yes | Me (course names from my study plan) |
 | activities | Small tools with vibe coding (Figma plugins, Chrome extensions), design and posters, achievements | yes | yes | yes | Me |
-| projects | TulparCredit (BIS team project, my role only), Smart Campus, Figma plugins; 2 screenshots | yes | yes | yes | Me; TulparCredit screenshot is team work |
+| projects | TulparCredit (BIS team project), Smart Campus, Lost & Found (Web Development team project), PhotoMeet (Flutter lab), Mockup Fit (my Figma plugin); 5 screenshots and a "My part" line on every card | yes | yes | yes | Me; TulparCredit screenshot is team work |
 | plans | Finish KBTU, front-end, product team, own product | yes | yes | yes | Me |
 | contact | GitHub link | yes | yes | yes | Me |
 | privacy | What the site stores and what is not published | yes | yes | yes | Me |
-| tab icon | `img/logo.svg`, letter N (only the browser tab icon) | — | — | — | Me |
-| screenshots | `img/tulpar-dashboard.jpg`, `img/smart-campus.jpg`, alt text in 3 languages | yes | yes | yes | From my course reports |
+| logo | `img/logo.svg` (tab icon) and the same N mark inline in the header, from my design portfolio | — | — | — | Me |
+| screenshots | `img/tulpar-dashboard.jpg`, `img/smart-campus.jpg`, `img/lost-and-found.jpg`, `img/photomeet.jpg`, `img/mockup-fit.jpg`, alt text in 3 languages | yes | yes | yes | From my course reports |
 | page metadata | title, meta description | yes | yes | yes | Me |
 
-No photos of people, certificates or external images are used. The two screenshots come from my own course reports. The TulparCredit screenshot was cropped so that the test client's name, IIN and the project's contacts are not visible.
+No photos of people, certificates or external images are used. The screenshots come from my own course reports and projects. Lost & Found was run locally with made-up test items; the Mockup Fit screenshot uses a generated test picture, not client work. The TulparCredit screenshot was cropped so that the test client's name, IIN and the project's contacts are not visible.
 
 ## Public / private / omitted
 

@@ -67,7 +67,7 @@ After the first draft I removed some personal items and an external link from th
 ### Backlog changes in iteration 2
 
 - After my own review of the site I removed the logo image, two hobby items that did not describe me well and two projects that were only ideas (DocsLens, Deal Finder). I added design and posters, Figma plugins, TulparCredit and an achievements card (the assignment asks for achievements).
-- I added two real project screenshots. Because of them NFR-05 changed from "page under 100 KB" to "page under 200 KB, screenshots compressed and lazy-loaded" (the page is about 118 KB).
+- I added two real project screenshots. Because of them NFR-05 changed from "page under 100 KB" to "page under 200 KB, screenshots compressed and lazy-loaded" (the page is about 185 KB with 5 screenshots).
 - From the AI review: a Privacy link in the menu (FR-11), reduced motion and focus outline (NFR-02).
 
 ## Traceability

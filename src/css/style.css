@@ -86,6 +86,11 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
   text-decoration: none;
 }
 
+/* N mark from my design portfolio: light legs, violet diagonal */
+.logo__mark { width: 33px; height: 18px; }
+.logo__leg { fill: var(--black); }
+.logo__diag { fill: var(--violet); }
+
 .nav { display: flex; gap: 18px; margin-left: auto; }
 .nav a { color: var(--text); text-decoration: none; font-size: 0.95rem; }
 .nav a:hover { color: var(--violet); }
@@ -118,12 +123,6 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
   /* soft violet glow in the top right corner */
   background: radial-gradient(circle at 85% 15%, rgba(106, 43, 255, 0.35) 0, transparent 45%), var(--bg);
 }
-.intro__grid {
-  display: grid;
-  grid-template-columns: 1fr 300px;
-  gap: 40px;
-  align-items: center;
-}
 .intro__hello { margin: 0; color: var(--muted); font-size: 1.1rem; }
 .intro__name { font-size: 4rem; font-weight: 600; letter-spacing: -0.04em; margin: 0 0 16px; }
 .intro__text { font-size: 1.15rem; max-width: 600px; }
@@ -141,12 +140,6 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
   color: var(--text);
 }
 .badge__dot { width: 8px; height: 8px; border-radius: 50%; background: #3ddc84; }
-
-/* Big numbers next to the intro text, separated by thin lines */
-.stats { list-style: none; margin: 0; padding: 0; }
-.stats li { padding: 14px 0; border-bottom: 1px solid var(--border); color: var(--muted); }
-.stats li:last-child { border-bottom: none; }
-.stats strong { display: block; font-size: 2.8rem; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em; color: var(--black); }
 
 .btn {
   display: inline-block;
@@ -203,7 +196,7 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
   .nav { order: 1; width: 100%; flex-wrap: wrap; gap: 4px 16px; margin-left: 0; }
 
   /* With JS: the links hide behind the Menu button */
-  .js .header__row { flex-wrap: nowrap; height: var(--header-height); padding-top: 0; padding-bottom: 0; }
+  .js .header__row { flex-wrap: nowrap; gap: 12px; height: var(--header-height); padding-top: 0; padding-bottom: 0; }
   .js .menu-btn { display: block; }
   .js .nav {
     display: none;
@@ -221,7 +214,6 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
   .lang { margin-left: auto; }
 
   .intro { padding: 48px 0 32px; }
-  .intro__grid { grid-template-columns: 1fr; }
   .intro__name { font-size: 2.8rem; }
   .cards--2, .cards--3 { grid-template-columns: 1fr; }
   h2 { font-size: 1.5rem; }
@@ -255,6 +247,9 @@ section { scroll-margin-top: var(--header-height); }
   border: 1px solid var(--border);
   margin-bottom: 14px;
 }
+
+/* "My part" line under the project text */
+.card p.card__role { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); color: var(--text); font-size: 0.92rem; }
 
 /* Tags on project cards */
 .tags { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
