@@ -10,7 +10,7 @@
 ## Links
 
 - Website: {{SITE_URL}}
-- Repository: https://github.com/{{GITHUB}}/tsis01-24B031771
+- Repository: https://github.com/nurdqulet/tsis01-24B031771
 - Release: tag `v1.0`
 - Vibe-coding platform: Claude (claude.ai)
 
