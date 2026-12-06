@@ -41,6 +41,7 @@ One-page static website with 8 blocks: intro, education, subjects, activities, p
 - No login or private area (no authentication)
 - No contact form, no database, no backend
 - No photo of me
+- No personal details beyond study (I decided to keep the site about study and technical projects)
 - No grades, phone number, address or email
 
 ## Backlog and iterations
@@ -58,3 +59,7 @@ Iteration 1 (6 Dec, about 19:00-20:30): requirements, design, first version with
 Iteration 2 (6 Dec, about 20:30-23:30): tests, AI review fixes, deployment, report.
 
 What changed after supervision: see [08_checkpoints.md](08_checkpoints.md).
+
+### Backlog change in iteration 1
+
+After the first draft I removed some personal items and an external link from the content. I want the site to be only about my study and technical projects. FR-07 and FR-09 stayed, but AC-05 and AC-08 were changed: projects have no external links, and the only contact is GitHub.
