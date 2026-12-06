@@ -3,12 +3,14 @@
 | Item | Source | Owner | License |
 | --- | --- | --- | --- |
 | HTML, CSS, JavaScript in `src/` | Written for this project with help of Claude (Anthropic), reviewed by me | Zhaksylyk Nurdaulet | MIT (see below) |
-| `src/img/logo.svg` (letter N) | Made for this project | Zhaksylyk Nurdaulet | MIT |
+| `src/img/logo.svg` (letter N, used only as the browser tab icon) | Made for this project | Zhaksylyk Nurdaulet | MIT |
+| `src/img/tulpar-dashboard.jpg` | Cropped screenshot from our BIS team project report (TulparCredit, Team 4). Cropped so that no names, IIN or contacts are visible | TulparCredit team (I am a member); used with the team's project materials | Course project, shown as part of my own portfolio of study work |
+| `src/img/smart-campus.jpg` | Cropped screenshot from my own Practice #12 report (Smart Campus app built in Bolt.new) | Zhaksylyk Nurdaulet | MIT |
 | Fonts | System fonts of the visitor's device (`system-ui`, Segoe UI, Roboto, Arial), not included in the repository | Device vendors | Not distributed |
 | Diagrams in `docs/diagrams/` | Made for this project (Mermaid sources, SVG wireframes) | Zhaksylyk Nurdaulet | MIT |
 | Mermaid CLI (only used on my computer to make PNG from .mmd) | https://github.com/mermaid-js/mermaid-cli | Mermaid contributors | MIT |
 | Course template structure | TSIS #01 template from the course | Course teacher | Used as required by the course |
 
-No photos, icons or components from other people are used on the site.
+No photos, icons or components from people outside my course projects are used on the site. The TulparCredit screenshot shows the team's shared work; on the site I only describe my own part.
 
 MIT License: Copyright (c) 2026 Zhaksylyk Nurdaulet. Permission is hereby granted, free of charge, to any person obtaining a copy of this software, to deal in the software without restriction, subject to including this notice. The software is provided "as is", without warranty of any kind.
