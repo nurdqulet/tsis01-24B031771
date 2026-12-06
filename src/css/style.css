@@ -154,9 +154,9 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
   font-size: 0.9rem;
 }
 
-/* Animation */
-.reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s, transform 0.6s; }
-.reveal.visible { opacity: 1; transform: none; }
+/* Animation (only when main.js has added the "js" class to <html>) */
+.js .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s, transform 0.6s; }
+.js .reveal.visible { opacity: 1; transform: none; }
 
 /* Tablet */
 @media (max-width: 900px) {
@@ -165,8 +165,14 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
 
 /* Mobile */
 @media (max-width: 720px) {
-  .menu-btn { display: block; }
-  .nav {
+  /* Without JS: the links stay visible in a second row under the logo */
+  .header__row { flex-wrap: wrap; height: auto; padding-top: 12px; padding-bottom: 12px; }
+  .nav { order: 1; width: 100%; flex-wrap: wrap; gap: 4px 16px; margin-left: 0; }
+
+  /* With JS: the links hide behind the Menu button */
+  .js .header__row { flex-wrap: nowrap; height: 64px; padding-top: 0; padding-bottom: 0; }
+  .js .menu-btn { display: block; }
+  .js .nav {
     display: none;
     position: absolute;
     top: 64px;
@@ -177,8 +183,8 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
     background: #fff;
     border-bottom: 1px solid var(--border);
   }
-  .nav a { padding: 14px 20px; border-top: 1px solid var(--border); }
-  .nav--open { display: flex; }
+  .js .nav a { padding: 14px 20px; border-top: 1px solid var(--border); }
+  .js .nav--open { display: flex; }
   .lang { margin-left: auto; }
 
   .logo span { display: none; }

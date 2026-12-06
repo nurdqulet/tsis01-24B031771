@@ -9,16 +9,16 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main" data-i18n="skip.link">Skip to content</a>
 
   <header class="header">
     <div class="container header__row">
-      <a class="logo" href="#intro" aria-label="Nurdaulet — home">
-        <img src="img/logo.svg" alt="Letter N logo of Nurdaulet" width="32" height="32">
+      <a class="logo" href="#intro" aria-label="Nurdaulet — home" data-i18n-attr="aria-label:logo.label">
+        <img src="img/logo.svg" alt="Letter N logo of Nurdaulet" data-i18n-attr="alt:logo.alt" width="32" height="32">
         <span>Nurdaulet</span>
       </a>
 
-      <nav class="nav" id="nav" aria-label="Main">
+      <nav class="nav" id="nav" aria-label="Main" data-i18n-attr="aria-label:nav.label">
         <a href="#education" data-i18n="nav.education">Education</a>
         <a href="#subjects" data-i18n="nav.subjects">Subjects</a>
         <a href="#activities" data-i18n="nav.activities">Activities</a>
@@ -45,10 +45,10 @@
         <div>
           <p class="intro__hello" data-i18n="intro.hello">Hi, I'm</p>
           <h1 class="intro__name" data-i18n="intro.name">Nurdaulet</h1>
-          <p class="intro__text" data-i18n="intro.text">I study Information Systems at KBTU in Almaty.</p>
+          <p class="intro__text" data-i18n="intro.text">I study Information Systems at KBTU in Almaty. I'm interested in web development and in building small tools that make everyday tasks easier.</p>
           <a class="btn" href="#projects" data-i18n="intro.cta">See my projects</a>
         </div>
-        <img class="intro__logo" src="img/logo.svg" alt="Large letter N logo in black and violet" width="220" height="220">
+        <img class="intro__logo" src="img/logo.svg" alt="Large letter N logo in black and violet" data-i18n-attr="alt:intro.logoAlt" width="220" height="220">
       </div>
     </section>
 
@@ -58,11 +58,11 @@
         <div class="cards cards--2">
           <article class="card">
             <h3 data-i18n="education.kbtu.title">Kazakh-British Technical University (KBTU)</h3>
-            <p data-i18n="education.kbtu.text">Bachelor's degree, Information Systems.</p>
+            <p data-i18n="education.kbtu.text">School of Information Technology and Engineering (SITE). Bachelor's degree, Information Systems. Started in 2024, expected graduation in 2028.</p>
           </article>
           <article class="card">
-            <h3 data-i18n="education.school.title">School</h3>
-            <p data-i18n="education.school.text">Secondary school, finished in 2024.</p>
+            <h3 data-i18n="education.school.title">School-Lyceum of Information Technology No. 3 named after S. Tolybekov (Kyzylorda)</h3>
+            <p data-i18n="education.school.text">Secondary school-lyceum with an IT focus, finished in 2024.</p>
           </article>
         </div>
       </div>
@@ -73,23 +73,23 @@
         <h2 data-i18n="subjects.title">Completed subjects</h2>
         <p class="lead" data-i18n="subjects.intro">Some of the courses I have already completed at KBTU:</p>
         <div class="cards cards--3">
-          <article class="card"><h3 data-i18n="subjects.pp.title"></h3><p data-i18n="subjects.pp.text"></p></article>
-          <article class="card"><h3 data-i18n="subjects.ads.title"></h3><p data-i18n="subjects.ads.text"></p></article>
-          <article class="card"><h3 data-i18n="subjects.web.title"></h3><p data-i18n="subjects.web.text"></p></article>
-          <article class="card"><h3 data-i18n="subjects.db.title"></h3><p data-i18n="subjects.db.text"></p></article>
-          <article class="card"><h3 data-i18n="subjects.net.title"></h3><p data-i18n="subjects.net.text"></p></article>
-          <article class="card"><h3 data-i18n="subjects.math.title"></h3><p data-i18n="subjects.math.text"></p></article>
+          <article class="card"><h3 data-i18n="subjects.pp.title">Principles of Programming 1 and 2</h3><p data-i18n="subjects.pp.text">Basics of programming: variables, loops, functions, then classes and working with files.</p></article>
+          <article class="card"><h3 data-i18n="subjects.ads.title">Algorithms and Data Structures</h3><p data-i18n="subjects.ads.text">Sorting, searching, stacks, queues, trees and graphs, and how to estimate complexity.</p></article>
+          <article class="card"><h3 data-i18n="subjects.web.title">Web Development</h3><p data-i18n="subjects.web.text">HTML, CSS and JavaScript, and how a website works from browser to server.</p></article>
+          <article class="card"><h3 data-i18n="subjects.db.title">Databases</h3><p data-i18n="subjects.db.text">Relational databases, SQL queries and designing tables.</p></article>
+          <article class="card"><h3 data-i18n="subjects.net.title">Computer Architecture and Networks</h3><p data-i18n="subjects.net.text">How a computer works inside and how data moves through a network.</p></article>
+          <article class="card"><h3 data-i18n="subjects.math.title">Discrete Structures, Linear Algebra, Calculus 1 and 2</h3><p data-i18n="subjects.math.text">The math base for programming: logic, sets, matrices, derivatives and integrals.</p></article>
         </div>
       </div>
     </section>
 
     <section id="activities" class="section reveal" data-section="activities">
       <div class="container">
-        <h2 data-i18n="activities.title">Hobbies and activities</h2>
+        <h2 data-i18n="activities.title">Interests and activities</h2>
         <div class="cards cards--3">
-          <article class="card"><h3 data-i18n="activities.pet.title"></h3><p data-i18n="activities.pet.text"></p></article>
-          <article class="card"><h3 data-i18n="activities.english.title"></h3><p data-i18n="activities.english.text"></p></article>
-          <article class="card"><h3 data-i18n="activities.free.title"></h3><p data-i18n="activities.free.text"></p></article>
+          <article class="card"><h3 data-i18n="activities.pet.title">Pet projects with AI tools</h3><p data-i18n="activities.pet.text">In my free time I try to build small tools for myself, like browser extensions, and I use AI coding assistants to learn faster.</p></article>
+          <article class="card"><h3 data-i18n="activities.english.title">Learning English</h3><p data-i18n="activities.english.text">I study English on my own every week. My goal is to reach a level where I can read documentation and speak with people freely.</p></article>
+          <article class="card"><h3 data-i18n="activities.free.title">Free time</h3><p data-i18n="activities.free.text">I like video games and anime.</p></article>
         </div>
       </div>
     </section>
@@ -98,10 +98,10 @@
       <div class="container">
         <h2 data-i18n="projects.title">Projects</h2>
         <div class="cards cards--2">
-          <article class="card"><h3 data-i18n="projects.is.title"></h3><p data-i18n="projects.is.text"></p></article>
-          <article class="card"><h3 data-i18n="projects.campus.title"></h3><p data-i18n="projects.campus.text"></p></article>
-          <article class="card"><h3 data-i18n="projects.docslens.title"></h3><p data-i18n="projects.docslens.text"></p></article>
-          <article class="card"><h3 data-i18n="projects.deals.title"></h3><p data-i18n="projects.deals.text"></p></article>
+          <article class="card"><h3 data-i18n="projects.is.title">Team project, Fundamentals of Information Systems</h3><p data-i18n="projects.is.text">A team course project where my role is system analyst: I describe requirements and processes.</p></article>
+          <article class="card"><h3 data-i18n="projects.campus.title">Smart Campus (course practice)</h3><p data-i18n="projects.campus.text">A room availability app that I build step by step in Bolt.new during Software Engineering practices.</p></article>
+          <article class="card"><h3 data-i18n="projects.docslens.title">DocsLens (in progress)</h3><p data-i18n="projects.docslens.text">A Chrome extension that reads a page with technical documentation and shows a short explanation in the side panel, using Gemini.</p></article>
+          <article class="card"><h3 data-i18n="projects.deals.title">Deal Finder (idea)</h3><p data-i18n="projects.deals.text">An idea for a Chrome extension that compares offers in Wolt and Glovo and shows the best discounts.</p></article>
         </div>
       </div>
     </section>
@@ -109,14 +109,14 @@
     <section id="plans" class="section reveal" data-section="plans">
       <div class="container">
         <h2 data-i18n="plans.title">Future plans</h2>
-        <p class="lead" data-i18n="plans.text"></p>
+        <p class="lead" data-i18n="plans.text">Finish my degree at KBTU in 2028. Learn front-end development well and improve my English. Later I want to work in a product team and build my own product.</p>
       </div>
     </section>
 
     <section id="contact" class="section reveal" data-section="contact">
       <div class="container">
         <h2 data-i18n="contact.title">Contact</h2>
-        <p class="lead" data-i18n="contact.text"></p>
+        <p class="lead" data-i18n="contact.text">The best way to reach me is through GitHub.</p>
         <div class="contact-links">
           <a class="btn" href="https://github.com/nurdqulet" target="_blank" rel="noopener noreferrer" data-i18n="contact.github">GitHub</a>
         </div>
@@ -126,7 +126,7 @@
     <section id="privacy" class="section section--muted reveal" data-section="privacy">
       <div class="container">
         <h2 data-i18n="privacy.title">Privacy</h2>
-        <p data-i18n="privacy.text"></p>
+        <p data-i18n="privacy.text">This site has no forms, no cookies and no analytics. It only saves your chosen language in your browser. I don't publish my phone number, address, grades or documents here.</p>
       </div>
     </section>
   </main>

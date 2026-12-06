@@ -1,5 +1,8 @@
 // Language switching, mobile menu and scroll animation.
 
+// Tell the CSS that JavaScript works. Without this class nothing is hidden.
+document.documentElement.classList.add("js");
+
 const SUPPORTED = ["kk", "ru", "en"];
 const DEFAULT_LANG = "en";
 const STORAGE_KEY = "lang";
