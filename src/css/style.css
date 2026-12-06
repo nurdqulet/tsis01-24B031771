@@ -95,17 +95,32 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
 .menu-btn { display: none; } /* shown only on mobile, see the media query */
 
 /* Intro */
-.intro { padding: 80px 0 60px; }
+.intro {
+  padding: 80px 0 60px;
+  /* soft violet light in the top right corner */
+  background: radial-gradient(circle at 85% 20%, #ece4ff 0, transparent 45%), var(--bg);
+}
 .intro__grid {
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: 1fr 300px;
   gap: 40px;
   align-items: center;
 }
 .intro__hello { margin: 0; color: var(--muted); font-size: 1.1rem; }
 .intro__name { font-size: 3.2rem; margin: 0 0 16px; }
 .intro__text { font-size: 1.15rem; max-width: 600px; }
-.intro__logo { width: 220px; }
+
+/* Short facts next to the intro text */
+.facts { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.facts li {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--violet);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  color: var(--muted);
+}
+.facts strong { display: block; color: var(--black); }
 
 .btn {
   display: inline-block;
@@ -179,10 +194,8 @@ h3 { font-size: 1.1rem; margin: 0 0 0.5rem; }
   .js .nav--open { display: flex; }
   .lang { margin-left: auto; }
 
-  .logo span { display: none; }
   .intro { padding: 48px 0 32px; }
   .intro__grid { grid-template-columns: 1fr; }
-  .intro__logo { display: none; }
   .intro__name { font-size: 2.4rem; }
   .cards--2, .cards--3 { grid-template-columns: 1fr; }
   h2 { font-size: 1.5rem; }
@@ -198,4 +211,24 @@ section { scroll-margin-top: var(--header-height); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .js .reveal { transition: none; transform: none; }
+}
+
+/* Cards: small lift on hover, violet line on top for interests */
+.card { transition: transform 0.2s, box-shadow 0.2s; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(17, 17, 17, 0.08); }
+.card--accent { border-top: 4px solid var(--violet); }
+
+/* Tags on project cards */
+.tags { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.tags li {
+  font-size: 0.8rem;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #ece4ff;
+  color: var(--violet-dark);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card { transition: none; }
+  .card:hover { transform: none; }
 }

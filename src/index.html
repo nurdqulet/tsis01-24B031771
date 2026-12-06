@@ -14,7 +14,6 @@
   <header class="header">
     <div class="container header__row">
       <a class="logo" href="#intro" aria-label="Nurdaulet — home" data-i18n-attr="aria-label:logo.label">
-        <img src="img/logo.svg" alt="Letter N logo of Nurdaulet" data-i18n-attr="alt:logo.alt" width="32" height="32">
         <span>Nurdaulet</span>
       </a>
 
@@ -49,7 +48,11 @@
           <p class="intro__text" data-i18n="intro.text">I study Information Systems at KBTU in Almaty. I'm interested in web development and in building small tools that make everyday tasks easier.</p>
           <a class="btn" href="#projects" data-i18n="intro.cta">See my projects</a>
         </div>
-        <img class="intro__logo" src="img/logo.svg" alt="Large letter N logo in black and violet" data-i18n-attr="alt:intro.logoAlt" width="220" height="220">
+        <ul class="facts">
+          <li><strong>KBTU</strong> <span data-i18n="intro.fact1">Information Systems, 2024–2028</span></li>
+          <li><strong>KK · RU · EN</strong> <span data-i18n="intro.fact2">three languages of this site</span></li>
+          <li><strong>HTML · CSS · JS</strong> <span data-i18n="intro.fact3">what this site is made of</span></li>
+        </ul>
       </div>
     </section>
 
@@ -87,10 +90,9 @@
     <section id="activities" class="section reveal" data-section="activities">
       <div class="container">
         <h2 data-i18n="activities.title">Interests and activities</h2>
-        <div class="cards cards--3">
-          <article class="card"><h3 data-i18n="activities.pet.title">Pet projects with AI tools</h3><p data-i18n="activities.pet.text">In my free time I try to build small tools for myself, like browser extensions, and I use AI coding assistants to learn faster.</p></article>
-          <article class="card"><h3 data-i18n="activities.english.title">Learning English</h3><p data-i18n="activities.english.text">I study English on my own every week. My goal is to reach a level where I can read documentation and speak with people freely.</p></article>
-          <article class="card"><h3 data-i18n="activities.free.title">Free time</h3><p data-i18n="activities.free.text">I like video games and anime.</p></article>
+        <div class="cards cards--2">
+          <article class="card card--accent"><h3 data-i18n="activities.pet.title">Small tools with vibe coding</h3><p data-i18n="activities.pet.text">In my free time I build small tools for my own needs with AI coding assistants: plugins for Figma and extensions for Chrome.</p></article>
+          <article class="card card--accent"><h3 data-i18n="activities.design.title">Design and posters</h3><p data-i18n="activities.design.text">I like graphic design: I make posters and simple visual layouts and try to keep them clean and readable.</p></article>
         </div>
       </div>
     </section>
@@ -98,11 +100,10 @@
     <section id="projects" class="section reveal" data-section="projects">
       <div class="container">
         <h2 data-i18n="projects.title">Projects</h2>
-        <div class="cards cards--2">
-          <article class="card"><h3 data-i18n="projects.is.title">Team project, Fundamentals of Information Systems</h3><p data-i18n="projects.is.text">A team course project where my role is system analyst: I describe requirements and processes.</p></article>
-          <article class="card"><h3 data-i18n="projects.campus.title">Smart Campus (course practice)</h3><p data-i18n="projects.campus.text">A room availability app that I build step by step in Bolt.new during Software Engineering practices.</p></article>
-          <article class="card"><h3 data-i18n="projects.docslens.title">DocsLens (in progress)</h3><p data-i18n="projects.docslens.text">A Chrome extension that reads a page with technical documentation and shows a short explanation in the side panel, using Gemini.</p></article>
-          <article class="card"><h3 data-i18n="projects.deals.title">Deal Finder (idea)</h3><p data-i18n="projects.deals.text">An idea for a Chrome extension that compares offers in Wolt and Glovo and shows the best discounts.</p></article>
+        <div class="cards cards--3">
+          <article class="card card--project"><ul class="tags"><li data-i18n="projects.is.tag1">Course</li><li data-i18n="projects.is.tag2">Team</li><li data-i18n="projects.is.tag3">System analyst</li></ul><h3 data-i18n="projects.is.title">Team project, Fundamentals of Information Systems</h3><p data-i18n="projects.is.text">A team course project where my role is system analyst: I describe requirements and processes.</p></article>
+          <article class="card card--project"><ul class="tags"><li data-i18n="projects.campus.tag1">Course</li><li data-i18n="projects.campus.tag2">Bolt.new</li><li data-i18n="projects.campus.tag3">Web app</li></ul><h3 data-i18n="projects.campus.title">Smart Campus (course practice)</h3><p data-i18n="projects.campus.text">A room availability app that I build step by step in Bolt.new during Software Engineering practices.</p></article>
+          <article class="card card--project"><ul class="tags"><li data-i18n="projects.figma.tag1">Personal</li><li data-i18n="projects.figma.tag2">JavaScript</li><li data-i18n="projects.figma.tag3">Figma</li></ul><h3 data-i18n="projects.figma.title">Plugins for Figma</h3><p data-i18n="projects.figma.text">Small plugins for Figma that do routine steps with images for me. I make them with vibe coding and use them myself.</p></article>
         </div>
       </div>
     </section>
@@ -110,7 +111,7 @@
     <section id="plans" class="section reveal" data-section="plans">
       <div class="container">
         <h2 data-i18n="plans.title">Future plans</h2>
-        <p class="lead" data-i18n="plans.text">Finish my degree at KBTU in 2028. Learn front-end development well and improve my English. Later I want to work in a product team and build my own product.</p>
+        <p class="lead" data-i18n="plans.text">Finish my degree at KBTU in 2028. Learn front-end development well. Later I want to work in a product team and build my own product.</p>
       </div>
     </section>
 
